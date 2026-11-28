@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-28T17:45:29.988424",
+    "last_updated": "2026-11-28T23:30:15.396205",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -266,7 +266,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 11359,
+      "steps": 11546,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -430,9 +430,9 @@
           "planned_tss_delta": 0.39,
           "hard_sessions_planned": 2,
           "race_proximity": 1,
-          "next_week_load": 0.5,
+          "next_week_load": 0.39,
           "plan_coverage_current_week": 0.4,
-          "plan_coverage_next_week": 1.0
+          "plan_coverage_next_week": 0.8
         },
         "data_quality": "good",
         "stream_agreement": false
@@ -465,7 +465,7 @@
     "p_max": 881,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 50.0,
-    "calculation_timestamp": "2026-11-28T17:45:29.987714",
+    "calculation_timestamp": "2026-11-28T23:30:15.395272",
     "data_quality": {
       "hrv_data_points": 6,
       "rhr_data_points": 7,
@@ -1065,7 +1065,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 11359,
+      "steps": 11546,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1124,18 +1124,6 @@
       "duration_formatted": "19m40s",
       "workout_summary": null,
       "description": "Warmup\n- Easy freestyle 150mtr 2:38/100m Pace\n\nMain Set\n- Rest 20s intensity=rest\n\n4x\n- Drill: single-arm 50mtr 2:49/100m Pace\n- Build freestyle 50mtr 2:25/100m Pace\n- Rest 10s intensity=rest\n\nCooldown\n- Easy freestyle 150mtr 2:47/100m Pace\n\n[Swim steps \u00b7 free \u00b7 drill:singleArm \u00b7 free \u00b7 drill:singleArm \u00b7 free \u00b7 drill:singleArm \u00b7 free \u00b7 drill:singleArm \u00b7 free \u00b7 free]\n\n[Weekly Plan - Race Week \u00b7 type:swimDrills \u00b7 v:1]"
-    },
-    {
-      "id": 159456147,
-      "date": "2026-12-03",
-      "name": "IntervalCoach - \u6062\u590d\u8dd1",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 24,
-      "duration_hours": 0.51,
-      "duration_formatted": "30m19s",
-      "workout_summary": null,
-      "description": "Warmup\n- 263s ramp 66-70% pace\n\nMain Set\n- Easy 12m 66-70% pace intensity=recovery\n- Shake Out 11m 68-72% pace intensity=recovery\n\nCooldown\n- 176s ramp 71-67% pace\n\n[Weekly Plan - Race Week \u00b7 type:recovery \u00b7 v:1]"
     },
     {
       "id": 159456094,
@@ -1356,6 +1344,18 @@
       "duration_hours": 1.01,
       "duration_formatted": "1h30s",
       "workout_summary": "3 \u00d7 3m | 6\u00d77m / 25s rec | 4m | 3m"
+    },
+    {
+      "id": 161767188,
+      "date": "2026-12-27",
+      "name": "IntervalCoach - \u957f\u8ddd\u79bb\u6709\u6c27",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 132,
+      "duration_hours": 2.08,
+      "duration_formatted": "2h5m",
+      "workout_summary": null,
+      "description_preview": "Warmup\n- 5m 65-69% pace\n- 10m 76-80% pace"
     },
     {
       "id": 98061710,
