@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:54:37.967662",
+  "generated_at": "2026-11-29T13:06:53.498273",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 7,
@@ -799,6 +799,72 @@
           "avg_cadence": 61.79,
           "zone": 1,
           "training_load": 3.2015588
+        }
+      ]
+    },
+    {
+      "activity_id": "i215967453",
+      "date": "2026-11-29",
+      "type": "Ride",
+      "name": "\u516c\u8def\u9a91\u884c",
+      "interval_summary": [
+        "1x 9m58s 123w",
+        "1x 10m22s 160w",
+        "1x 12m52s 125w",
+        "1x 6m12s 114w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "598s@123w70rpm",
+          "duration_secs": 598,
+          "avg_power": 123,
+          "max_power": 371,
+          "avg_hr": 126,
+          "max_hr": 148,
+          "avg_cadence": 70.43345,
+          "zone": 1,
+          "training_load": 5.581434,
+          "decoupling": -4.626381
+        },
+        {
+          "type": "WORK",
+          "label": "622s@160w79rpm",
+          "duration_secs": 622,
+          "avg_power": 160,
+          "max_power": 476,
+          "avg_hr": 144,
+          "max_hr": 160,
+          "avg_cadence": 78.848076,
+          "zone": 2,
+          "training_load": 7.8305564,
+          "decoupling": -7.8093376
+        },
+        {
+          "type": "WORK",
+          "label": "772s@125w68rpm",
+          "duration_secs": 772,
+          "avg_power": 125,
+          "max_power": 362,
+          "avg_hr": 132,
+          "max_hr": 151,
+          "avg_cadence": 68.04405,
+          "zone": 1,
+          "training_load": 6.3691754,
+          "decoupling": 3.6145995
+        },
+        {
+          "type": "WORK",
+          "label": "372s@114w51rpm",
+          "duration_secs": 372,
+          "avg_power": 114,
+          "max_power": 402,
+          "avg_hr": 126,
+          "max_hr": 143,
+          "avg_cadence": 51.051052,
+          "zone": 1,
+          "training_load": 2.9748247,
+          "decoupling": 13.181497
         }
       ]
     }
