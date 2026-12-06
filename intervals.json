@@ -1,82 +1,9 @@
 {
-  "generated_at": "2026-12-05T18:42:18.861689",
+  "generated_at": "2026-12-06T00:36:08.477496",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 7,
   "activities": [
-    {
-      "activity_id": "i215521639",
-      "date": "2026-11-28",
-      "type": "Run",
-      "name": "IntervalCoach - \u6062\u590d\u8dd1",
-      "interval_summary": [
-        "2x 3m29s 299w"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1104,
-          "avg_power": 268,
-          "max_power": 328,
-          "avg_hr": 129,
-          "max_hr": 143,
-          "avg_cadence": 86.57764,
-          "zone": 2,
-          "training_load": 15.365545,
-          "decoupling": 4.3885965
-        },
-        {
-          "type": "WORK",
-          "label": "209s@299w88rpm",
-          "duration_secs": 207,
-          "avg_power": 302,
-          "max_power": 341,
-          "avg_hr": 133,
-          "max_hr": 142,
-          "avg_cadence": 88.52657,
-          "zone": 3,
-          "training_load": 3.753968,
-          "decoupling": 2.3467975
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 244,
-          "avg_power": 285,
-          "max_power": 392,
-          "avg_hr": 132,
-          "max_hr": 138,
-          "avg_cadence": 89.36475,
-          "zone": 3,
-          "training_load": 3.88742,
-          "decoupling": -16.480392
-        },
-        {
-          "type": "WORK",
-          "label": "209s@299w88rpm",
-          "duration_secs": 211,
-          "avg_power": 295,
-          "max_power": 331,
-          "avg_hr": 133,
-          "max_hr": 140,
-          "avg_cadence": 87.592415,
-          "zone": 3,
-          "training_load": 3.7761602,
-          "decoupling": 2.2458255
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 78,
-          "avg_power": 273,
-          "max_power": 319,
-          "avg_hr": 133,
-          "max_hr": 135,
-          "avg_cadence": 88.80769,
-          "zone": 2,
-          "training_load": 1.2252587,
-          "decoupling": 6.4320307
-        }
-      ]
-    },
     {
       "activity_id": "i215904119",
       "date": "2026-11-29",
