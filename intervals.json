@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:36:08.477496",
+  "generated_at": "2026-12-06T08:14:56.559076",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 7,
@@ -646,6 +646,156 @@
           "avg_hr": 124,
           "max_hr": 124,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i218881692",
+      "date": "2026-12-06",
+      "type": "Run",
+      "name": "\u9ec4\u6d66\u533a - Shanghai Marathon",
+      "interval_summary": [
+        "2x 4m30s 291w",
+        "1x 7m1s 287w",
+        "2x 3m35s 288w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 6370,
+          "avg_power": 253,
+          "max_power": 432,
+          "avg_hr": 142,
+          "max_hr": 156,
+          "avg_cadence": 84.41743,
+          "zone": 2,
+          "training_load": 84.48498,
+          "decoupling": 0.3169524
+        },
+        {
+          "type": "WORK",
+          "label": "270s@291w91rpm",
+          "duration_secs": 261,
+          "avg_power": 288,
+          "max_power": 339,
+          "avg_hr": 153,
+          "max_hr": 158,
+          "avg_cadence": 92.030655,
+          "zone": 3,
+          "training_load": 4.276224,
+          "decoupling": 4.0853643
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 144,
+          "avg_power": 292,
+          "max_power": 386,
+          "avg_hr": 153,
+          "max_hr": 164,
+          "avg_cadence": 90.44444,
+          "zone": 3,
+          "training_load": 2.3921778,
+          "decoupling": -15.171374
+        },
+        {
+          "type": "WORK",
+          "label": "421s@287w90rpm",
+          "duration_secs": 421,
+          "avg_power": 287,
+          "max_power": 317,
+          "avg_hr": 157,
+          "max_hr": 161,
+          "avg_cadence": 89.66983,
+          "zone": 3,
+          "training_load": 7.042114,
+          "decoupling": 4.149208
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 17,
+          "avg_power": 274,
+          "max_power": 290,
+          "avg_hr": 159,
+          "max_hr": 160,
+          "avg_cadence": 89.411766,
+          "zone": 2,
+          "training_load": 0.25027022,
+          "decoupling": -3.6647346
+        },
+        {
+          "type": "WORK",
+          "label": "270s@291w91rpm",
+          "duration_secs": 278,
+          "avg_power": 293,
+          "max_power": 342,
+          "avg_hr": 156,
+          "max_hr": 160,
+          "avg_cadence": 90.8777,
+          "zone": 3,
+          "training_load": 4.74651,
+          "decoupling": -1.1428336
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 730,
+          "avg_power": 275,
+          "max_power": 344,
+          "avg_hr": 155,
+          "max_hr": 160,
+          "avg_cadence": 89.68356,
+          "zone": 2,
+          "training_load": 11.22448,
+          "decoupling": 1.9625322
+        },
+        {
+          "type": "WORK",
+          "label": "215s@288w91rpm",
+          "duration_secs": 223,
+          "avg_power": 292,
+          "max_power": 340,
+          "avg_hr": 157,
+          "max_hr": 162,
+          "avg_cadence": 90.955154,
+          "zone": 3,
+          "training_load": 3.7558265,
+          "decoupling": 0.74849796
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 280,
+          "avg_power": 269,
+          "max_power": 367,
+          "avg_hr": 155,
+          "max_hr": 162,
+          "avg_cadence": 87.62143,
+          "zone": 2,
+          "training_load": 4.30528,
+          "decoupling": 8.012356
+        },
+        {
+          "type": "WORK",
+          "label": "215s@288w91rpm",
+          "duration_secs": 206,
+          "avg_power": 284,
+          "max_power": 314,
+          "avg_hr": 158,
+          "max_hr": 164,
+          "avg_cadence": 90.23301,
+          "zone": 3,
+          "training_load": 3.3517065,
+          "decoupling": 0.5134831
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 9374,
+          "avg_power": 245,
+          "max_power": 398,
+          "avg_hr": 151,
+          "max_hr": 166,
+          "avg_cadence": 85.4793,
+          "zone": 2,
+          "training_load": 122.29992,
+          "decoupling": 5.852563
         }
       ]
     }
