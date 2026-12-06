@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-06T08:14:56.679790",
+    "last_updated": "2026-12-06T17:15:51.931691",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -268,7 +268,7 @@
       "respiration": null,
       "body_fat_pct": 13.697916,
       "abdomen_cm": null,
-      "steps": 60958,
+      "steps": 61883,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -429,7 +429,7 @@
           "planned_tss_delta": null,
           "hard_sessions_planned": 1,
           "race_proximity": 0,
-          "next_week_load": 1.02,
+          "next_week_load": 0.85,
           "plan_coverage_current_week": 0.2,
           "plan_coverage_next_week": 1.2
         },
@@ -466,7 +466,7 @@
     "p_max": 877,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 50.0,
-    "calculation_timestamp": "2026-12-06T08:14:56.558331",
+    "calculation_timestamp": "2026-12-06T17:15:51.930502",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -956,7 +956,7 @@
       "respiration": null,
       "body_fat_pct": 13.697916,
       "abdomen_cm": null,
-      "steps": 60958,
+      "steps": 61883,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -981,16 +981,16 @@
       "description": "[IC course:f815ff3b3d61e2dfbce90ac2fff7f7a6]"
     },
     {
-      "id": 159453353,
+      "id": 164960096,
       "date": "2026-12-08",
-      "name": "IntervalCoach - \u6062\u590d\u6162\u8dd1",
+      "name": "IntervalCoach - \u6062\u590d\u9a91\u884c",
       "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 37,
-      "duration_hours": 0.79,
-      "duration_formatted": "47m23s",
+      "sport_type": "Ride",
+      "planned_tss": 19,
+      "duration_hours": 0.83,
+      "duration_formatted": "50m",
       "workout_summary": null,
-      "description": "Warmup\n- 446s ramp 66-70% pace\n\nMain Set\n- Easy 18m 66-70% pace intensity=recovery\n- Shake Out 17m 68-72% pace intensity=recovery\n\nCooldown\n- 297s ramp 71-67% pace\n\n[Weekly Plan - Recovery \u00b7 type:recovery \u00b7 v:1]"
+      "description": "Warmup\n- 8m ramp 106-129w 85rpm\n\nMain Set\n- Easy Spin 85rpm 19m 106-118w 85rpm intensity=recovery\n- Loosen Up 90rpm 18m 118-129w 90rpm intensity=recovery\n\nCooldown\n- 5m ramp 129-106w\n\n[Weekly Plan - Recovery \u00b7 type:recovery \u00b7 v:1]\n\n[Watts @ FTP 235]"
     },
     {
       "id": 159453369,
