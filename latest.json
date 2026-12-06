@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-06T17:15:51.931691",
+    "last_updated": "2026-12-06T23:33:55.242530",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -268,7 +268,7 @@
       "respiration": null,
       "body_fat_pct": 13.697916,
       "abdomen_cm": null,
-      "steps": 61883,
+      "steps": 60770,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -429,7 +429,7 @@
           "planned_tss_delta": null,
           "hard_sessions_planned": 1,
           "race_proximity": 0,
-          "next_week_load": 0.85,
+          "next_week_load": 0.74,
           "plan_coverage_current_week": 0.2,
           "plan_coverage_next_week": 1.2
         },
@@ -466,7 +466,7 @@
     "p_max": 877,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 50.0,
-    "calculation_timestamp": "2026-12-06T17:15:51.930502",
+    "calculation_timestamp": "2026-12-06T23:33:55.241279",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -956,7 +956,7 @@
       "respiration": null,
       "body_fat_pct": 13.697916,
       "abdomen_cm": null,
-      "steps": 61883,
+      "steps": 60770,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -990,7 +990,7 @@
       "duration_hours": 0.83,
       "duration_formatted": "50m",
       "workout_summary": null,
-      "description": "Warmup\n- 8m ramp 106-129w 85rpm\n\nMain Set\n- Easy Spin 85rpm 19m 106-118w 85rpm intensity=recovery\n- Loosen Up 90rpm 18m 118-129w 90rpm intensity=recovery\n\nCooldown\n- 5m ramp 129-106w\n\n[Weekly Plan - Recovery \u00b7 type:recovery \u00b7 v:1]\n\n[Watts @ FTP 235]"
+      "description": "Warmup\n- 8m ramp 106-129w 85rpm\n\nMain Set\n- Easy Spin 85rpm 19m 106-118w 85rpm intensity=recovery\n- Loosen Up 90rpm 18m 118-129w 90rpm intensity=recovery\n\nCooldown\n- 5m ramp 129-106w\n\n[Weekly Plan - Build \u00b7 type:recovery \u00b7 v:1]\n\n[Watts @ FTP 235]"
     },
     {
       "id": 159453369,
@@ -1002,7 +1002,7 @@
       "duration_hours": 0.55,
       "duration_formatted": "32m51s",
       "workout_summary": null,
-      "description": "Warmup\n- Easy freestyle 250mtr 2:38/100m Pace\n\nMain Set\n- Rest 13s intensity=rest\n\n4x\n- Drill: 6-1-6 side kick 50mtr 2:49/100m Pace\n- Build freestyle 50mtr 2:25/100m Pace\n- Rest 6s intensity=rest\n\n4x\n- Drill: fingertip drag 50mtr 2:49/100m Pace\n- Build freestyle 50mtr 2:25/100m Pace\n- Rest 6s intensity=rest\n\nCooldown\n- Easy freestyle 150mtr 2:47/100m Pace\n\n[Weekly Plan - Recovery \u00b7 type:swimTechniqueEndurance \u00b7 v:1]"
+      "description": "Warmup\n- Easy freestyle 250mtr 2:38/100m Pace\n\nMain Set\n- Rest 13s intensity=rest\n\n4x\n- Drill: 6-1-6 side kick 50mtr 2:49/100m Pace\n- Build freestyle 50mtr 2:25/100m Pace\n- Rest 6s intensity=rest\n\n4x\n- Drill: fingertip drag 50mtr 2:49/100m Pace\n- Build freestyle 50mtr 2:25/100m Pace\n- Rest 6s intensity=rest\n\nCooldown\n- Easy freestyle 150mtr 2:47/100m Pace\n\n[Weekly Plan - Build \u00b7 type:swimTechniqueEndurance \u00b7 v:1]"
     },
     {
       "id": 159453420,
@@ -1014,7 +1014,7 @@
       "duration_hours": 0.69,
       "duration_formatted": "41m19s",
       "workout_summary": null,
-      "description": "Warmup\n- 142s ramp 65-69% pace\n- 142s ramp 75-79% pace\n- 95s ramp 84-88% pace\n\nMain Set\n- Aerobic 20m 73-90% pace\n- Tempo Touch 474s 91-97% pace\n- Easy Finish 189s 71-75% pace\n\nCooldown\n- 142s ramp 75-71% pace\n- 95s ramp 69-65% pace\n\n[Weekly Plan - Recovery \u00b7 type:longRun \u00b7 v:1]"
+      "description": "Warmup\n- 142s ramp 65-69% pace\n- 142s ramp 75-79% pace\n- 95s ramp 84-88% pace\n\nMain Set\n- Aerobic 20m 73-90% pace\n- Tempo Touch 474s 91-97% pace\n- Easy Finish 189s 71-75% pace\n\nCooldown\n- 142s ramp 75-71% pace\n- 95s ramp 69-65% pace\n\n[Weekly Plan - Build \u00b7 type:longRun \u00b7 v:1]"
     },
     {
       "id": 164778410,
@@ -1026,19 +1026,19 @@
       "duration_hours": 0.75,
       "duration_formatted": "45m",
       "workout_summary": "7m | 4\u00d76m / 30s rec | 7m | 5m",
-      "description": "Warmup\n- 7m 66-70% pace\n\nMain Set\n4x\n- Easy 6m 67-71% pace intensity=recovery\n- Form Drill 30s 67-71% pace intensity=recovery\n\nMain Set\n- Easy 7m 67-71% pace intensity=recovery\n\nCooldown\n- 5m 66-70% pace\n\n[Weekly Plan - Recovery \u00b7 type:recoveryDrills \u00b7 v:1]"
+      "description": "Warmup\n- 7m 66-70% pace\n\nMain Set\n4x\n- Easy 6m 67-71% pace intensity=recovery\n- Form Drill 30s 67-71% pace intensity=recovery\n\nMain Set\n- Easy 7m 67-71% pace intensity=recovery\n\nCooldown\n- 5m 66-70% pace\n\n[Weekly Plan - Build \u00b7 type:recoveryDrills \u00b7 v:1]"
     },
     {
-      "id": 159453716,
+      "id": 165230431,
       "date": "2026-12-12",
-      "name": "IntervalCoach - \u957f\u8ddd\u79bb\u6709\u6c27\u8dd1",
+      "name": "IntervalCoach - 3x7 \u6709\u6c27\u8010\u529b\u52a0\u901f\u8dd1",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 65,
-      "duration_hours": 1.04,
-      "duration_formatted": "1h2m14s",
-      "workout_summary": null,
-      "description": "Warmup\n- 205s ramp 65-69% pace\n- 359s ramp 76-80% pace\n\nMain Set\n- Settle In 411s 72-82% pace\n- Steady Aerobic 40m 80-84% pace\n\nCooldown\n- 205s ramp 75-71% pace\n- 154s ramp 69-65% pace\n\n[Weekly Plan - Recovery \u00b7 type:longAerobic \u00b7 v:1]"
+      "planned_tss": 41,
+      "duration_hours": 0.63,
+      "duration_formatted": "38m",
+      "workout_summary": "3 \u00d7 2m | 3\u00d77m / 30s rec | 5m | 30s | 2 \u00d7 2m",
+      "description": "Warmup\n- 2m 65-69% pace\n- 2m 75-79% pace\n- 2m 84-88% pace\n\nMain Set\n3x\n- Aerobic 7m 73-90% pace\n- Pickup 30s 91-97% pace\n\nMain Set\n- Aerobic 5m 73-90% pace\n- Pickup 30s 91-97% pace\n\nCooldown\n- 2m 71-75% pace\n- 2m 65-69% pace\n\n[Weekly Plan - Build \u00b7 type:enduranceWithPickups \u00b7 v:1]"
     },
     {
       "id": 159453897,
@@ -1050,7 +1050,7 @@
       "duration_hours": 0.77,
       "duration_formatted": "46m18s",
       "workout_summary": "2m33s | 4m15s | 51s | 25m | 5\u00d717s / 1m17s rec | 17s | 1m17s | 2m33s | 1m42s",
-      "description": "Warmup\n- 153s ramp 65-69% pace\n- 255s ramp 71-75% pace\n\nMain Set\n- Endurance 51s 71-75% pace\n- Easy Run 25m 67-72% pace\n\n5x\n- Stride 17s 125-130% pace\n- Jog 77s 67-71% pace\n\nMain Set\n- Stride 17s 125-130% pace\n- Endurance 77s 71-75% pace\n\nCooldown\n- 153s ramp 75-71% pace\n- 102s ramp 69-65% pace\n\n[Weekly Plan - Recovery \u00b7 type:strides \u00b7 v:1]"
+      "description": "Warmup\n- 153s ramp 65-69% pace\n- 255s ramp 71-75% pace\n\nMain Set\n- Endurance 51s 71-75% pace\n- Easy Run 25m 67-72% pace\n\n5x\n- Stride 17s 125-130% pace\n- Jog 77s 67-71% pace\n\nMain Set\n- Stride 17s 125-130% pace\n- Endurance 77s 71-75% pace\n\nCooldown\n- 153s ramp 75-71% pace\n- 102s ramp 69-65% pace\n\n[Weekly Plan - Build \u00b7 type:strides \u00b7 v:1]"
     },
     {
       "id": 164700672,
@@ -1278,11 +1278,11 @@
   ],
   "workout_summary_stats": {
     "attempted": 24,
-    "success": 7,
-    "patternA": 7,
+    "success": 8,
+    "patternA": 8,
     "patternB": 0,
     "bail_no_workout_doc": 2,
-    "bail_no_match": 17
+    "bail_no_match": 16
   },
   "weekly_summary": {
     "total_training_hours": 7.23,
