@@ -65,29 +65,20 @@
       "menstrual": "menstrual_phase and menstrual_phase_predicted are not on the 1-4 scale. Values: PERIOD, FOLLICULAR, OVULATION, LUTEAL, etc."
     },
     "quick_stats": {
-      "total_training_hours": 7.23,
-      "total_training_formatted": "7h13m",
-      "total_activities": 4,
-      "total_tss": 359
+      "total_training_hours": 6.09,
+      "total_training_formatted": "6h5m",
+      "total_activities": 3,
+      "total_tss": 291
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-07T16:22:42.196726",
+    "last_updated": "2026-12-08T05:19:39.812394",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
   },
   "alerts": [
-    {
-      "metric": "rhr",
-      "value": 60,
-      "severity": "warning",
-      "threshold": "\u2191\u22655bpm vs baseline (53)",
-      "context": "RHR 60 is 7bpm above baseline. Monitor \u2014 alarm if persists >2 days.",
-      "persistence_days": 1,
-      "tier": 1
-    },
     {
       "metric": "durability",
       "value": 7.37,
@@ -108,43 +99,43 @@
     }
   ],
   "readiness_decision": {
-    "recommendation": "modify",
-    "priority": 2,
+    "recommendation": "go",
+    "priority": 3,
     "signals": {
       "hrv": {
-        "status": "amber",
-        "value": 38.0,
-        "baseline_7d": 46.7,
-        "delta_pct": -18.6
+        "status": "green",
+        "value": 50.0,
+        "baseline_7d": 46.9,
+        "delta_pct": 6.6
       },
       "rhr": {
-        "status": "red",
-        "value": 60,
-        "baseline_7d": 53,
-        "delta_bpm": 7
+        "status": "green",
+        "value": 54,
+        "baseline_7d": 53.3,
+        "delta_bpm": 0.7
       },
       "sleep": {
         "status": "amber",
-        "hours": 6.8,
+        "hours": 5.7,
         "quality": 3
       },
       "acwr": {
         "status": "green",
-        "value": 1.18
+        "value": 1.01
       },
       "ri": {
-        "status": "amber",
-        "value": 0.72
+        "status": "green",
+        "value": 1.05
       },
       "tsb": {
         "status": "green",
-        "value": -7.2
+        "value": -1.2
       }
     },
     "signal_summary": {
-      "green": 2,
-      "amber": 3,
-      "red": 1,
+      "green": 5,
+      "amber": 1,
+      "red": 0,
       "unavailable": 0
     },
     "phase_context": {
@@ -154,40 +145,28 @@
       "modifier_applied": "default"
     },
     "race_week_defers": false,
-    "modification": {
-      "triggers": [
-        "rhr",
-        "hrv",
-        "sleep",
-        "ri"
-      ],
-      "suggested_adjustments": {
-        "intensity": "reduce",
-        "volume": "reduce",
-        "cap_zone": null
-      }
-    },
-    "reason": "P2 signal count. 1 red (rhr), 3 amber (hrv, sleep, ri).",
+    "modification": null,
+    "reason": "P3 green light. 5 green, 1 amber (threshold 2), 0 red.",
     "alarm_refs": []
   },
   "history": {
     "available": true,
     "last_generated": "2026-11-15",
-    "age_days": 22,
+    "age_days": 23,
     "total_months": 14,
     "history_confidence": "high"
   },
   "summary": {
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 7.23,
-    "total_activities": 4,
+    "total_duration_decimal_hours": 6.09,
+    "total_activities": 3,
     "by_activity_type": {
       "Run": {
-        "duration_decimal_hours": 6.74,
-        "count": 3,
-        "tss": 349,
-        "distance_km": 58.6
+        "duration_decimal_hours": 5.61,
+        "count": 2,
+        "tss": 281,
+        "distance_km": 47.9
       },
       "Swim": {
         "duration_decimal_hours": 0.49,
@@ -199,11 +178,11 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 45.19,
-      "atl": 52.35,
-      "tsb": -7.16,
-      "ramp_rate": 1.3,
-      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
+      "ctl": 44.13,
+      "atl": 45.38,
+      "tsb": -1.25,
+      "ramp_rate": 1.27,
+      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
       "eftp": 235.4,
@@ -240,19 +219,19 @@
     },
     "current_metrics": {
       "weight_kg": 76.8,
-      "resting_hr": 60,
-      "hrv": 38.0,
+      "resting_hr": 54,
+      "hrv": 50.0,
       "sleep_quality": 3,
-      "sleep_hours": 6.8,
-      "sleep_formatted": "6h48m",
-      "sleep_score": 62.0,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
+      "sleep_hours": 5.7,
+      "sleep_formatted": "5h42m",
+      "sleep_score": 78.0,
+      "fatigue": 2,
+      "soreness": 3,
+      "stress": 1,
+      "mood": 2,
+      "motivation": 3,
+      "injury": 1,
+      "hydration": 2,
       "spO2": null,
       "blood_glucose": null,
       "systolic": null,
@@ -262,7 +241,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 6438,
+      "steps": 1053,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -274,60 +253,60 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": 0.72,
-    "hrv_baseline_7d": 46.7,
-    "rhr_baseline_7d": 53,
+    "recovery_index": 1.05,
+    "hrv_baseline_7d": 46.9,
+    "rhr_baseline_7d": 53.3,
     "hrv_baseline_28d": 46.1,
     "rhr_baseline_28d": 52.7,
-    "latest_hrv": 38.0,
-    "latest_rhr": 60,
-    "acwr": 1.18,
+    "latest_hrv": 50.0,
+    "latest_rhr": 54,
+    "acwr": 1.01,
     "acwr_interpretation": "optimal",
-    "monotony": 0.56,
-    "monotony_interpretation": "normal (primary sport 0.54, total 0.56 inflated by multi-sport)",
+    "monotony": 0.45,
+    "monotony_interpretation": "normal",
     "primary_sport": "run",
-    "primary_sport_monotony": 0.54,
-    "primary_sport_tss_7d": 349.0,
-    "effective_monotony": 0.54,
+    "primary_sport_monotony": null,
+    "primary_sport_tss_7d": 281.0,
+    "effective_monotony": 0.45,
     "multi_sport_detected": true,
-    "strain": 201.0,
-    "stress_tolerance": 3.6,
-    "load_recovery_ratio": 5.0,
-    "tss_7d_total": 359.0,
-    "tss_28d_total": 1215.0,
+    "strain": 131.0,
+    "stress_tolerance": 2.9,
+    "load_recovery_ratio": 2.8,
+    "tss_7d_total": 291.0,
+    "tss_28d_total": 1154.0,
     "zone_distribution_7d": {
-      "z1_hours": 2.05,
-      "z2_hours": 3.95,
-      "z3_hours": 1.23,
+      "z1_hours": 1.58,
+      "z2_hours": 3.33,
+      "z3_hours": 1.18,
       "z4_plus_hours": 0.0,
-      "total_hours": 7.23,
+      "total_hours": 6.09,
       "zone_basis": "hr"
     },
-    "grey_zone_percentage": 16.9,
+    "grey_zone_percentage": 19.4,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
     "quality_intensity_percentage": 0.1,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
-    "polarisation_index": 0.83,
+    "polarisation_index": 0.8,
     "polarisation_note": "Easy time (Z1+Z2) / Total - target ~80% in polarized training",
     "hard_days_this_week": 0,
     "hard_days_note": "Power ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. HR fallback (when no power): z4+ >= 10min, z5+ >= 5min. Per Seiler 3-zone model + Foster. HR-based days flagged with intensity_basis: hr",
     "seiler_tid_7d": {
-      "z1_seconds": 21607,
-      "z2_seconds": 4411,
+      "z1_seconds": 17661,
+      "z2_seconds": 4262,
       "z3_seconds": 17,
-      "z1_pct": 83.0,
-      "z2_pct": 16.9,
+      "z1_pct": 80.5,
+      "z2_pct": 19.4,
       "z3_pct": 0.1,
       "polarization_index": null,
       "classification": "Base",
       "zone_basis": "hr"
     },
     "seiler_tid_7d_primary": {
-      "z1_seconds": 19847,
-      "z2_seconds": 4411,
+      "z1_seconds": 15901,
+      "z2_seconds": 4262,
       "z3_seconds": 17,
-      "z1_pct": 81.8,
-      "z2_pct": 18.2,
+      "z1_pct": 78.8,
+      "z2_pct": 21.1,
       "z3_pct": 0.1,
       "polarization_index": null,
       "classification": "Base",
@@ -335,23 +314,23 @@
       "sport": "run"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 66966,
-      "z2_seconds": 9768,
+      "z1_seconds": 63429,
+      "z2_seconds": 9767,
       "z3_seconds": 4547,
-      "z1_pct": 82.4,
-      "z2_pct": 12.0,
-      "z3_pct": 5.6,
+      "z1_pct": 81.6,
+      "z2_pct": 12.6,
+      "z3_pct": 5.8,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "mixed"
     },
     "seiler_tid_28d_primary": {
-      "z1_seconds": 47373,
-      "z2_seconds": 7333,
+      "z1_seconds": 43836,
+      "z2_seconds": 7332,
       "z3_seconds": 2197,
-      "z1_pct": 83.3,
-      "z2_pct": 12.9,
-      "z3_pct": 3.9,
+      "z1_pct": 82.1,
+      "z2_pct": 13.7,
+      "z3_pct": 4.1,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "hr",
@@ -400,9 +379,9 @@
       "completed_days": 0,
       "matched_days": 0,
       "planned_dates": [
-        "2026-12-01",
         "2026-12-02",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-08"
       ],
       "completed_dates": []
     },
@@ -418,10 +397,10 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 0.7,
+          "planned_tss_delta": 0.66,
           "hard_sessions_planned": 4,
           "race_proximity": null,
-          "next_week_load": 1.37,
+          "next_week_load": 1.27,
           "plan_coverage_current_week": 0.8,
           "plan_coverage_next_week": 1.2
         },
@@ -456,16 +435,16 @@
     "p_max": 877,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-07T16:22:42.195598",
+    "calculation_timestamp": "2026-12-08T05:19:39.811690",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 4,
-      "activities_28d": 22,
+      "activities_7d": 3,
+      "activities_28d": 21,
       "planned_workouts_7d": 4,
       "ftp_history_days": {
-        "indoor": 266,
-        "outdoor": 266
+        "indoor": 267,
+        "outdoor": 267
       }
     }
   },
@@ -625,103 +604,9 @@
       },
       "has_intervals": true,
       "description": "\ud83d\udcca IntervalCoach Analysis\nWorkout score: 9/10\nTSS: 10\n\u8bad\u7ec3\u523a\u6fc0: recovery\n\n\ud83d\udcc8 \u8fdb\u6b65\uff08\u5bf9\u6bd4 4 \u5468\u524d\uff09 \u2014 \"IntervalCoach - \u6e10\u8fdb\u6709\u6c27\u6cf3\", 11\u67084\u65e5\nTrend: \u7a33\u5b9a\n\n\ud83d\udd17 interval.coach/r/G97RXQ"
-    },
-    {
-      "id": "i216950935",
-      "date": "2026-12-01T21:06:22",
-      "type": "Run",
-      "name": "Training Session",
-      "duration_hours": 1.14,
-      "distance_km": 10.64,
-      "tss": 68,
-      "intensity_factor": 77.066666,
-      "avg_power": 287,
-      "normalized_power": 289,
-      "avg_hr": 142,
-      "max_hr": 161,
-      "avg_cadence": 87.97682,
-      "avg_speed": 9.3,
-      "max_speed": 10.9,
-      "avg_pace": null,
-      "avg_temp": 18.64004,
-      "weather": null,
-      "humidity": null,
-      "wind_speed": null,
-      "work_kj": 1176.1,
-      "calories": 794,
-      "carbs_used": null,
-      "carbs_ingested": null,
-      "variability_index": 1.0069686,
-      "decoupling": 4.859467,
-      "efficiency_factor": 2.0352113,
-      "hrrc": null,
-      "elevation_m": 54.59852,
-      "feel": 2,
-      "rpe": 2,
-      "zone_distribution": {
-        "hr_zones": {
-          "z1_time": 1686,
-          "z2_time": 2260,
-          "z3_time": 149,
-          "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
-        },
-        "power_zones": {
-          "z1_time": 10,
-          "z2_time": 1892,
-          "z3_time": 2083,
-          "z4_time": 110,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
-        }
-      },
-      "has_intervals": true,
-      "description": "\ud83d\udcca IntervalCoach Analysis\nWorkout score: 10/10\nTSS: 68\n\u8bad\u7ec3\u523a\u6fc0: endurance\n\u9884\u8ba1\u6062\u590d: 13h\n\n\ud83d\udcc8 \u8fdb\u6b65\uff08\u5bf9\u6bd4 2 \u5468\u524d\uff09 \u2014 \"IntervalCoach - \u8f7b\u677e\u8010\u529b\u8dd1\", 11\u670812\u65e5\nHR: +0 bpm\nTrend: \u7a33\u5b9a\n\n\ud83d\udd17 interval.coach/r/G97RXQ"
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-12-01",
-      "weight_kg": null,
-      "resting_hr": 52,
-      "hrv_rmssd": 49.0,
-      "hrv_sdnn": null,
-      "sleep_hours": 7.47,
-      "sleep_formatted": "7h28m",
-      "sleep_quality": 2,
-      "sleep_score": 88.0,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": 50.0,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": 18790,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-12-02",
       "weight_kg": null,
@@ -955,6 +840,45 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2026-12-08",
+      "weight_kg": null,
+      "resting_hr": 54,
+      "hrv_rmssd": 50.0,
+      "hrv_sdnn": null,
+      "sleep_hours": 5.7,
+      "sleep_formatted": "5h42m",
+      "sleep_quality": 3,
+      "sleep_score": 78.0,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": 2,
+      "soreness": 3,
+      "stress": 1,
+      "mood": 2,
+      "motivation": 3,
+      "injury": 1,
+      "hydration": 2,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": 1053,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "planned_workouts": [
@@ -971,7 +895,7 @@
       "description": "Warmup\n- 11m 64-68% pace\n\nMain Set\n- Easy 28m 66-70% pace intensity=recovery\n- Shake Out 28m 68-72% pace intensity=recovery\n\nCooldown\n- 8m 67-71% pace\n\n[Weekly Plan - Recovery \u00b7 type:recovery \u00b7 v:1]"
     },
     {
-      "id": 165500181,
+      "id": 165827620,
       "date": "2026-12-09",
       "name": "IntervalCoach - \u6709\u6c27\u6280\u672f\u8010\u529b",
       "type": "WORKOUT",
@@ -983,19 +907,19 @@
       "description": "Warmup\n- Easy freestyle (2:38) 250mtr 2:38/100m Pace\n\nMain Set\n- Rest 13s intensity=rest\n\n3x\n- Drill: 6-1-6 side kick (2:49) 50mtr 2:49/100m Pace\n- Build freestyle (2:25) 50mtr 2:25/100m Pace\n- Rest 7s intensity=rest\n\n3x\n- Drill: fingertip drag (2:49) 50mtr 2:49/100m Pace\n- Build freestyle (2:25) 50mtr 2:25/100m Pace\n- Rest 7s intensity=rest\n\n3x\n- Drill: single-arm (2:49) 50mtr 2:49/100m Pace\n- Build freestyle (2:25) 50mtr 2:25/100m Pace\n- Rest 7s intensity=rest\n\nCooldown\n- Easy freestyle (2:47) 200mtr 2:47/100m Pace\n\n[Weekly Plan - Recovery \u00b7 type:swimTechniqueEndurance \u00b7 v:1]"
     },
     {
-      "id": 165543466,
+      "id": 165827629,
       "date": "2026-12-11",
-      "name": "IntervalCoach - \u6709\u6c27\u8010\u529b",
+      "name": "IntervalCoach - \u8102\u4ee3\u8c22\u8010\u529b\u8dd1",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 94,
-      "duration_hours": 1.62,
-      "duration_formatted": "1h37m",
+      "planned_tss": 64,
+      "duration_hours": 1.17,
+      "duration_formatted": "1h10m",
       "workout_summary": null,
-      "description": "Warmup\n- 5m 65-69% pace\n- 10m 69-73% pace\n\nMain Set\n- Settle In 24m 71-75% pace\n- Aerobic 24m 82-90% pace\n- Cruise 24m 73-80% pace\n\nCooldown\n- 5m 71-75% pace\n- 5m 65-69% pace\n\n[Weekly Plan - Recovery \u00b7 type:endurance \u00b7 v:1]"
+      "description": "Warmup\n- 4m 65-69% pace\n- 7m 69-73% pace\n\nMain Set\n- Settle In 17m 71-75% pace\n- Fat Max 17m 77-81% pace\n- Cruise 18m 73-77% pace\n\nCooldown\n- 4m 71-75% pace\n- 3m 65-69% pace\n\n[Weekly Plan - Recovery \u00b7 type:enduranceFatMax \u00b7 v:1]"
     },
     {
-      "id": 165500317,
+      "id": 165827722,
       "date": "2026-12-13",
       "name": "IntervalCoach - \u8010\u529b\u8e0f\u9891",
       "type": "WORKOUT",
@@ -1007,180 +931,179 @@
       "description": "Warmup\n- 14m ramp 106-165w 85rpm\n\nMain Set\n- Settle In 85rpm 7m 165w 85rpm\n\n4x\n- High Cadence 100rpm 8m 165w 100rpm\n- Low Cadence 70rpm 8m 165w 70rpm\n\nCooldown\n- 10m ramp 153-106w\n\n\n[Weekly Plan - Recovery \u00b7 type:enduranceCadence \u00b7 v:1]\n\n[Watts @ FTP 235]"
     },
     {
-      "id": 165500379,
+      "id": 165827788,
       "date": "2026-12-15",
-      "name": "IntervalCoach - \u8010\u529b\u8e0f\u9891\u52a0\u901f",
+      "name": "IntervalCoach - \u6e10\u8fdb\u6709\u6c27",
       "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 21,
-      "duration_hours": 0.5,
-      "duration_formatted": "30m",
-      "workout_summary": "5m @130W | 3\u00d75m @164W / 1m rec | 4m @164W | 3m @130W"
+      "sport_type": "Run",
+      "planned_tss": 47,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": null,
+      "description": "Warmup\n- 6m ramp 68-72% pace\n\nMain Set\n- Low Aerobic 12m 71-75% pace\n- Mid Aerobic 11m 73-90% pace\n- Upper Aerobic 11m 89-93% pace\n\nCooldown\n- 5m ramp 72-68% pace\n\n[Weekly Plan - Base \u00b7 type:enduranceProgressive \u00b7 v:1]"
     },
     {
-      "id": 165500408,
+      "id": 165827803,
       "date": "2026-12-16",
-      "name": "IntervalCoach - \u6709\u6c27\u6280\u672f\u7ec3\u4e60",
+      "name": "IntervalCoach - \u6709\u6c27\u8010\u529b\u81ea\u7531\u6cf3",
       "type": "WORKOUT",
       "sport_type": "Swim",
-      "planned_tss": 34,
-      "duration_hours": 0.71,
-      "duration_formatted": "42m40s",
-      "workout_summary": null,
-      "description_preview": "Warmup\n- Easy freestyle (2:38) 350mtr 2:38/100m Pace\nMain Set"
-    },
-    {
-      "id": 165543513,
-      "date": "2026-12-17",
-      "name": "IntervalCoach - \u6709\u6c27\u957f\u8dd1",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 74,
-      "duration_hours": 1.22,
-      "duration_formatted": "1h13m",
-      "workout_summary": null,
-      "description_preview": "Warmup\n- 3m ramp 65-69% pace\n- 3m ramp 75-79% pace"
-    },
-    {
-      "id": 165543617,
-      "date": "2026-12-18",
-      "name": "IntervalCoach - \u6e10\u8fdb\u6709\u6c27\u8dd1",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 71,
-      "duration_hours": 1.13,
-      "duration_formatted": "1h8m",
-      "workout_summary": null,
-      "description_preview": "Warmup\n- 10m ramp 68-72% pace\nMain Set"
-    },
-    {
-      "id": 165543889,
-      "date": "2026-12-19",
-      "name": "IntervalCoach - \u6709\u6c27\u8282\u594f\u95f4\u6b47",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 76,
-      "duration_hours": 1.3,
-      "duration_formatted": "1h18m",
-      "workout_summary": "12m | 3m | 16\u00d71m15s / 1m rec | 16m | 3m | 8m"
-    },
-    {
-      "id": 165544646,
-      "date": "2026-12-20",
-      "name": "IntervalCoach - \u957f\u8ddd\u79bb\u6709\u6c27\u8dd1",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 77,
-      "duration_hours": 1.23,
-      "duration_formatted": "1h14m",
-      "workout_summary": null,
-      "description_preview": "Warmup\n- 3m ramp 65-69% pace\n- 8m ramp 76-80% pace"
-    },
-    {
-      "id": 165526465,
-      "date": "2026-12-22",
-      "name": "IntervalCoach - \u6709\u6c27\u8010\u529b",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 23,
-      "duration_hours": 0.5,
-      "duration_formatted": "30m",
-      "workout_summary": null,
-      "description_preview": "Warmup\n- 5m ramp 106-153w 85rpm\nMain Set"
-    },
-    {
-      "id": 165526583,
-      "date": "2026-12-23",
-      "name": "IntervalCoach - \u7a33\u6001\u6709\u6c27\u6e38\u6cf3",
-      "type": "WORKOUT",
-      "sport_type": "Swim",
-      "planned_tss": 24,
-      "duration_hours": 0.59,
-      "duration_formatted": "35m8s",
+      "planned_tss": 25,
+      "duration_hours": 0.65,
+      "duration_formatted": "39m5s",
       "workout_summary": null,
       "description_preview": "Warmup\n- Easy freestyle (2:38) 200mtr 2:38/100m Pace\nTechnique"
     },
     {
-      "id": 165544075,
-      "date": "2026-12-24",
-      "name": "IntervalCoach - \u6700\u5927\u8102\u80aa\u6c27\u5316\u8010\u529b\u8dd1",
+      "id": 165827832,
+      "date": "2026-12-17",
+      "name": "IntervalCoach - \u6709\u6c27\u95f4\u6b47",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 83,
+      "planned_tss": 49,
+      "duration_hours": 0.74,
+      "duration_formatted": "44m20s",
+      "workout_summary": "2 \u00d7 1m | 40s | 26\u00d745s / 45s rec | 40s | 2m"
+    },
+    {
+      "id": 165827854,
+      "date": "2026-12-18",
+      "name": "IntervalCoach - \u6062\u590d\u8dd1",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 35,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": null,
+      "description_preview": "Warmup\n- 7m 64-68% pace\nMain Set"
+    },
+    {
+      "id": 165827863,
+      "date": "2026-12-19",
+      "name": "IntervalCoach - \u957f\u8ddd\u79bb\u8010\u529b\u8dd1",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 146,
+      "duration_hours": 2.42,
+      "duration_formatted": "2h25m",
+      "workout_summary": null,
+      "description_preview": "Warmup\n- 5m 65-69% pace\n- 5m 75-79% pace"
+    },
+    {
+      "id": 165827873,
+      "date": "2026-12-20",
+      "name": "IntervalCoach - \u8010\u529b\u8e0f\u9891",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 24,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
+      "description_preview": "Warmup\n- 5m ramp 106-165w 85rpm\nMain Set"
+    },
+    {
+      "id": 165827884,
+      "date": "2026-12-22",
+      "name": "IntervalCoach - 7x8 \u8010\u529b\u77ed\u52a0\u901f",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 96,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": "2 \u00d7 5m | 4m | 7\u00d78m / 30s rec | 7m | 30s | 5m | 4m"
+    },
+    {
+      "id": 165838610,
+      "date": "2026-12-23",
+      "name": "IntervalCoach - \u6709\u6c27\u8010\u529b\u6e38\u6cf3",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 25,
+      "duration_hours": 0.65,
+      "duration_formatted": "39m5s",
+      "workout_summary": null,
+      "description_preview": "Warmup\n- Easy freestyle (2:38) 200mtr 2:38/100m Pace\nTechnique"
+    },
+    {
+      "id": 165838623,
+      "date": "2026-12-24",
+      "name": "IntervalCoach - \u8282\u594f\u95f4\u6b47",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 80,
+      "duration_hours": 1.3,
+      "duration_formatted": "1h18m",
+      "workout_summary": "4m | 11m | 9\u00d73m / 2m rec | 5m | 13m"
+    },
+    {
+      "id": 165838663,
+      "date": "2026-12-25",
+      "name": "IntervalCoach - \u8f7b\u677e\u6062\u590d\u8dd1",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 35,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": null,
+      "description_preview": "Warmup\n- 7m 64-68% pace\nMain Set"
+    },
+    {
+      "id": 165838694,
+      "date": "2026-12-26",
+      "name": "IntervalCoach - \u6709\u6c27\u957f\u8dd1",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 151,
+      "duration_hours": 2.5,
+      "duration_formatted": "2h30m",
+      "workout_summary": null,
+      "description_preview": "Warmup\n- 5m 65-69% pace\n- 5m 75-79% pace"
+    },
+    {
+      "id": 165838816,
+      "date": "2026-12-27",
+      "name": "IntervalCoach - \u8010\u529b\u9ad8\u8e0f\u9891",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 50,
+      "duration_hours": 1.17,
+      "duration_formatted": "1h10m",
+      "workout_summary": "11m @130W | 4\u00d710m @164W / 1m rec | 8m @164W | 7m @130W"
+    },
+    {
+      "id": 165838873,
+      "date": "2026-12-29",
+      "name": "IntervalCoach - \u6e10\u8fdb\u6709\u6c27",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 93,
       "duration_hours": 1.5,
       "duration_formatted": "1h30m",
       "workout_summary": null,
       "description_preview": "Warmup\n- 5m 65-69% pace\n- 9m 69-73% pace"
     },
     {
-      "id": 165544228,
-      "date": "2026-12-25",
-      "name": "IntervalCoach - \u6e10\u8fdb\u6709\u6c27",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 84,
-      "duration_hours": 1.35,
-      "duration_formatted": "1h21m",
-      "workout_summary": null,
-      "description_preview": "Warmup\n- 12m ramp 68-72% pace\nMain Set"
-    },
-    {
-      "id": 165526718,
-      "date": "2026-12-26",
-      "name": "IntervalCoach - \u6709\u6c27\u8010\u529b\u8dd1",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 175,
-      "duration_hours": 2.5,
-      "duration_formatted": "2h30m",
-      "workout_summary": null,
-      "description_preview": "Warmup\n- 15m ramp 78-87% pace\nMain Set"
-    },
-    {
-      "id": 165544505,
-      "date": "2026-12-27",
-      "name": "IntervalCoach - \u6709\u6c27\u8010\u529b\u8dd1",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 117,
-      "duration_hours": 1.98,
-      "duration_formatted": "1h59m",
-      "workout_summary": null,
-      "description_preview": "Warmup\n- 5m 65-69% pace\n- 10m 69-73% pace"
-    },
-    {
-      "id": 165526801,
-      "date": "2026-12-29",
-      "name": "IntervalCoach - \u8010\u529b\u9ad8\u8f6c\u901f\u7259\u5305",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 21,
-      "duration_hours": 0.5,
-      "duration_formatted": "30m",
-      "workout_summary": "5m @130W | 3\u00d75m @164W / 1m rec | 4m @164W | 3m @130W"
-    },
-    {
-      "id": 165527197,
+      "id": 165838971,
       "date": "2026-12-30",
-      "name": "IntervalCoach - \u6709\u6c27\u6280\u672f\u8010\u529b",
+      "name": "IntervalCoach - \u6709\u6c27\u6280\u672f\u7ec3\u4e60",
       "type": "WORKOUT",
       "sport_type": "Swim",
-      "planned_tss": 34,
-      "duration_hours": 0.79,
-      "duration_formatted": "47m39s",
+      "planned_tss": 28,
+      "duration_hours": 0.66,
+      "duration_formatted": "39m52s",
       "workout_summary": null,
-      "description_preview": "Warmup\n- Easy freestyle (2:38) 350mtr 2:38/100m Pace\nMain Set"
+      "description_preview": "Warmup\n- Easy freestyle (2:38) 300mtr 2:38/100m Pace\nMain Set"
     },
     {
-      "id": 165544879,
+      "id": 165839107,
       "date": "2026-12-31",
-      "name": "IntervalCoach - 8x7 \u8010\u529b\u8dd1\u77ed\u52a0\u901f",
+      "name": "IntervalCoach - \u8f7b\u677e\u6709\u6c27\u95f4\u6b47\u8dd1",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 85,
-      "duration_hours": 1.32,
-      "duration_formatted": "1h19m20s",
-      "workout_summary": "3 \u00d7 4m | 8\u00d77m / 25s rec | 2 \u00d7 4m"
+      "planned_tss": 87,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": "5m | 12m | 30\u00d745s / 45s rec | 15m | 13m"
     },
     {
       "id": 98061710,
@@ -1195,57 +1118,68 @@
       "description_preview": "2027\u8d5b\u5b63"
     },
     {
-      "id": 165545062,
+      "id": 165839179,
       "date": "2027-01-01",
-      "name": "IntervalCoach - \u957f\u6709\u6c27\u8dd1",
+      "name": "IntervalCoach - \u6062\u590d\u6162\u8dd1",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 101,
-      "duration_hours": 1.6,
-      "duration_formatted": "1h36m",
+      "planned_tss": 35,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
       "workout_summary": null,
-      "description_preview": "Warmup\n- 4m ramp 65-69% pace\n- 9m ramp 76-80% pace"
+      "description_preview": "Warmup\n- 7m 64-68% pace\nMain Set"
     },
     {
-      "id": 165527416,
+      "id": 165839201,
       "date": "2027-01-02",
-      "name": "IntervalCoach - \u6709\u6c27\u8010\u529b",
+      "name": "IntervalCoach - \u6e10\u8fdb\u6709\u6c27\u8dd1",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 175,
+      "planned_tss": 159,
       "duration_hours": 2.5,
       "duration_formatted": "2h30m",
       "workout_summary": null,
-      "description_preview": "Warmup\n- 15m ramp 78-87% pace\nMain Set"
+      "description_preview": "Warmup\n- 5m 65-69% pace\n- 10m 69-73% pace"
     },
     {
-      "id": 165545169,
+      "id": 165839221,
       "date": "2027-01-03",
+      "name": "IntervalCoach - \u8010\u529b\u9ad8\u8f6c\u901f",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 74,
+      "duration_hours": 1.75,
+      "duration_formatted": "1h45m",
+      "workout_summary": "15m @130W | 6\u00d711m @164W / 1m rec | 8m @164W | 10m @130W"
+    },
+    {
+      "id": 165839248,
+      "date": "2027-01-05",
       "name": "IntervalCoach - \u6709\u6c27\u8010\u529b\u8dd1",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 131,
-      "duration_hours": 2.22,
-      "duration_formatted": "2h13m",
+      "planned_tss": 53,
+      "duration_hours": 0.9,
+      "duration_formatted": "54m",
       "workout_summary": null,
-      "description_preview": "Warmup\n- 5m 65-69% pace\n- 10m 69-73% pace"
+      "description_preview": "Warmup\n- 8m ramp 68-72% pace\nMain Set"
     }
   ],
   "workout_summary_stats": {
-    "attempted": 22,
-    "success": 5,
-    "patternA": 5,
+    "attempted": 23,
+    "success": 7,
+    "patternA": 7,
     "patternB": 0,
     "bail_no_workout_doc": 1,
-    "bail_no_match": 17
+    "bail_no_match": 16
   },
   "weekly_summary": {
-    "total_training_hours": 7.23,
-    "total_training_formatted": "7h13m",
-    "total_tss": 359,
-    "activities_count": 4,
-    "avg_hrv": 46.7,
-    "avg_resting_hr": 53.0
+    "total_training_hours": 6.09,
+    "total_training_formatted": "6h5m",
+    "total_tss": 291,
+    "activities_count": 3,
+    "avg_hrv": 46.9,
+    "avg_resting_hr": 53.3
   },
   "race_calendar": {
     "next_race": null,
