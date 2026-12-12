@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-12T04:33:04.036655",
+    "last_updated": "2026-12-12T20:10:09.481827",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -129,7 +129,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 0.9
+        "value": 11.7
       }
     },
     "signal_summary": {
@@ -184,17 +184,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 43.1,
-      "atl": 42.16,
-      "tsb": 0.94,
-      "ramp_rate": 1.72,
+      "ctl": 40.79,
+      "atl": 29.12,
+      "tsb": 11.67,
+      "ramp_rate": -0.58,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 234.5,
-      "w_prime": 19587,
+      "eftp": 234.2,
+      "w_prime": 19567,
       "w_prime_kj": 19.6,
-      "p_max": 873,
+      "p_max": 872,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -247,7 +247,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 954,
+      "steps": 5543,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -379,14 +379,12 @@
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       }
     },
-    "consistency_index": 0.33,
+    "consistency_index": 1.0,
     "consistency_details": {
-      "planned_days": 3,
+      "planned_days": 1,
       "completed_days": 1,
       "matched_days": 1,
       "planned_dates": [
-        "2026-12-10",
-        "2026-12-11",
         "2026-12-12"
       ],
       "completed_dates": [
@@ -405,11 +403,11 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 0.82,
-          "hard_sessions_planned": 3,
+          "planned_tss_delta": null,
+          "hard_sessions_planned": 2,
           "race_proximity": null,
           "next_week_load": 0.71,
-          "plan_coverage_current_week": 0.6,
+          "plan_coverage_current_week": 0.4,
           "plan_coverage_next_week": 1.2
         },
         "data_quality": "good",
@@ -437,19 +435,19 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 234.5,
-    "w_prime": 19587,
+    "eftp": 234.2,
+    "w_prime": 19567,
     "w_prime_kj": 19.6,
-    "p_max": 873,
+    "p_max": 872,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-12T04:33:03.863632",
+    "calculation_timestamp": "2026-12-12T20:10:09.480928",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 3,
       "activities_28d": 20,
-      "planned_workouts_7d": 6,
+      "planned_workouts_7d": 2,
       "ftp_history_days": {
         "indoor": 271,
         "outdoor": 271
@@ -878,7 +876,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 954,
+      "steps": 5543,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -891,30 +889,6 @@
   ],
   "planned_workouts": [
     {
-      "id": 167187855,
-      "date": "2026-12-12",
-      "name": "IntervalCoach - \u8f7b\u677e\u8dd1\u52a0\u901f\u8dd1",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 51,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h1s",
-      "workout_summary": "11m | 31m | 5\u00d720s / 1m30s rec | 20s | 8m31s",
-      "description": "Warmup\n- 11m 67-71% pace\n\nMain Set\n- Easy Run 31m 67-72% pace\n\n5x\n- Stride 20s 125-130% pace\n- Jog 1m30 67-71% pace\n\nMain Set\n- Stride 20s 125-130% pace\n\nCooldown\n- 8m31 66-70% pace\n\n[Weekly Plan - Recovery \u00b7 type:strides \u00b7 v:1]"
-    },
-    {
-      "id": 167184886,
-      "date": "2026-12-12",
-      "name": "IntervalCoach - \u8010\u529b\u52a0\u901f",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 47,
-      "duration_hours": 1.08,
-      "duration_formatted": "1h5m",
-      "workout_summary": "10m @130W | 4\u00d78m @164W / 1m30s rec | 10m @164W | 7m @130W",
-      "description": "Warmup\n- 10m ramp 106-153w 85rpm\n\nMain Set\n4x\n- Endurance 88rpm 8m 153-176w 88rpm\n- Pickup 92rpm 1m30 179-193w 92rpm\n\nMain Set\n- Endurance 88rpm 10m 153-176w 88rpm\n\nCooldown\n- 7m ramp 153-106w\n\n[Weekly Plan - Recovery \u00b7 type:enduranceWithPickups \u00b7 v:1]\n\n[Watts @ FTP 235]"
-    },
-    {
       "id": 167486582,
       "date": "2026-12-12",
       "name": "IntervalCoach - \u8f7b\u677e\u6062\u590d\u9a91",
@@ -925,6 +899,18 @@
       "duration_formatted": "1h",
       "workout_summary": null,
       "description": "Warmup\n- ShanksChen\uff0c\u6b22\u8fce\uff01\u4eca\u5929\u8f7b\u677e\u6062\u590d\u9a91\u884c 15^ \u4eca\u5929\u8f7b\u677e\u9a91\u884c\uff0c\u7ed9\u8eab\u4f53\u6062\u590d\u7a7a\u95f4\u3002\u4f60\u4f1a\u4ee5\u66f4\u5145\u6c9b\u7684\u72b6\u6001\u7ee7\u7eed\u524d\u8fdb\u3002 9m ramp 110-134w 85rpm\n\nMain Set\n- Easy 85rpm 5^ \u6062\u590d\u9a91\uff1a\u653e\u8f7b\u677e\uff0c\u7ed9\u8eab\u4f53\u9002\u5e94\u7684\u65f6\u95f4 120^ \u653e\u677e\u8e29\u8e0f\uff0c\u8ba9\u8eab\u4f53\u8f7b\u677e\u6062\u590d\u3002 5m 117w 85rpm intensity=recovery\n- Spin 100rpm 5^ \u9ad8\u8e0f\u9891\uff1a\u8f7b\u76c8\u8e29\u8e0f\uff0c\u4e0d\u8981\u5f39\u8df3 3m 117w 100rpm intensity=recovery\n- Low Cadence 75rpm 5^ \u4f4e\u8e0f\u9891\uff1a\u5750\u7a33\uff0c\u7528\u9acb\u90e8\u53d1\u529b 2m 117w 75rpm intensity=recovery\n- Easy 85rpm 5^ \u518d\u6765\u4e00\u6b21\u8f7b\u677e\u9a91\u884c\uff0c\u57fa\u7840\u5c31\u662f\u8fd9\u6837\u7ec3\u51fa\u6765\u7684 120^ \u7a33\u5b9a\u8282\u594f\uff0c\u79ef\u7d2f\u57fa\u7840\u8010\u529b\u3002 5m 117w 85rpm intensity=recovery\n- Spin 100rpm 5^ \u8f6c\u8d77\u6765\uff0c\u5750\u57ab\u4e0a\u4fdd\u6301\u653e\u677e 3m 117w 100rpm intensity=recovery\n- Low Cadence 75rpm 5^ \u5927\u76d8\u9f7f\u6bd4\uff0c\u5706\u6da6\u753b\u5708\uff0c\u4e0d\u8981\u6643\u8f66 2m 117w 75rpm intensity=recovery\n- Easy 85rpm 5^ \u91cd\u65b0\u6c89\u4e0b\u6765\uff0c\u8fd9\u91cc\u4e0d\u7528\u8ffd\u8d76\u4ec0\u4e48 3m 117w 85rpm intensity=recovery\n- Easy 85rpm 5^ \u56de\u5230\u7a33\u5b9a\u8282\u594f\uff0c\u547c\u5438\u653e\u677e 120^ \u8f7b\u677e\u5bf9\u4f60\u4eca\u5929\u6700\u6709\u5e2e\u52a9\u3002 240^ \u4fdd\u6301\u8212\u9002\uff0c\u52a8\u4f5c\u81ea\u7136\u987a\u7545\u3002 7m 129w 85rpm intensity=recovery\n- Spin 100rpm 5^ \u5feb\u901f\u53cc\u811a\uff0c\u4e0a\u8eab\u5b89\u9759 3m 129w 100rpm intensity=recovery\n- Low Cadence 75rpm 5^ \u626d\u77e9\u65f6\u95f4\uff1a\u5168\u7a0b\u53d1\u529b\u63a8\u52a8 2m 129w 75rpm intensity=recovery\n- Easy 85rpm 5^ \u4fdd\u6301\u8e0f\u9891\u5706\u6da6\u3001\u653e\u677e 120^ \u5706\u6da6\u7684\u8e0f\u9891\uff0c\u653e\u677e\u7684\u63e1\u628a 5m 129w 85rpm intensity=recovery\n- Spin 100rpm 5^ \u9ad8\u8e0f\u9891\uff1a\u8f7b\u76c8\u8e29\u8e0f\uff0c\u4e0d\u8981\u5f39\u8df3 3m 129w 100rpm intensity=recovery\n- Low Cadence 75rpm 5^ \u4f4e\u8e0f\u9891\uff1a\u5750\u7a33\uff0c\u7528\u9acb\u90e8\u53d1\u529b 2m 129w 75rpm intensity=recovery\n\nCooldown\n- \u9a91\u5f97\u5f88\u68d2\uff0c\u5e26\u7740\u8f7b\u677e\u7ee7\u7eed\u524d\u8fdb 10^ \u4f60\u7ec3\u4e60\u4e86\u8f7b\u677e\u7a33\u5b9a\u7684\u8e29\u8e0f\u3002\u5e26\u7740\u8fd9\u4efd\u4ece\u5bb9\uff0c\u7ee7\u7eed\u52a0\u6cb9\uff01 6m ramp 134-110w\n\n[Watts @ FTP 244]"
+    },
+    {
+      "id": 167184886,
+      "date": "2026-12-13",
+      "name": "IntervalCoach - \u8010\u529b\u52a0\u901f",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 47,
+      "duration_hours": 1.08,
+      "duration_formatted": "1h5m",
+      "workout_summary": "10m @130W | 4\u00d78m @164W / 1m30s rec | 10m @164W | 7m @130W",
+      "description": "Warmup\n- 10m ramp 106-153w 85rpm\n\nMain Set\n4x\n- Endurance 88rpm 8m 153-176w 88rpm\n- Pickup 92rpm 1m30 179-193w 92rpm\n\nMain Set\n- Endurance 88rpm 10m 153-176w 88rpm\n\nCooldown\n- 7m ramp 153-106w\n\n[Weekly Plan - Recovery \u00b7 type:enduranceWithPickups \u00b7 v:1]\n\n[Watts @ FTP 235]"
     },
     {
       "id": 167185070,
@@ -1199,7 +1185,7 @@
       "workout_summary": "2m38s | 17s | 5\u00d72m21s / 17s rec | 2m47s"
     },
     {
-      "id": 167495455,
+      "id": 167709631,
       "date": "2027-01-09",
       "name": "IntervalCoach - \u8f7b\u677e\u8dd1\u52a0\u901f\u8dd1",
       "type": "WORKOUT",
@@ -1223,9 +1209,9 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 27,
-    "success": 10,
-    "patternA": 10,
+    "attempted": 26,
+    "success": 9,
+    "patternA": 9,
     "patternB": 0,
     "bail_no_workout_doc": 1,
     "bail_no_match": 17
