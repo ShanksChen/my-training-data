@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:43:17.933619",
+  "generated_at": "2026-12-12T04:33:03.864686",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 7,
@@ -268,6 +268,94 @@
           "avg_hr": 102,
           "max_hr": 109,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i221529255",
+      "date": "2026-12-12",
+      "type": "VirtualRide",
+      "name": "IntervalCoach - \u8f7b\u677e\u6062\u590d\u9a91",
+      "interval_summary": [
+        "1x 8m1s 122w",
+        "2x 19m37s 119w",
+        "1x 5m 119w",
+        "1x 1s 117w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "481s@122w85rpm",
+          "duration_secs": 481,
+          "avg_power": 122,
+          "max_power": 225,
+          "avg_hr": 112,
+          "max_hr": 116,
+          "avg_cadence": 84.6237,
+          "zone": 1,
+          "training_load": 3.2789125
+        },
+        {
+          "type": "WORK",
+          "label": "1177s@119w88rpm",
+          "duration_secs": 1213,
+          "avg_power": 115,
+          "max_power": 176,
+          "avg_hr": 114,
+          "max_hr": 129,
+          "avg_cadence": 86.865,
+          "zone": 1,
+          "training_load": 7.527539,
+          "decoupling": -3.722692
+        },
+        {
+          "type": "WORK",
+          "label": "1177s@119w88rpm",
+          "duration_secs": 1141,
+          "avg_power": 122,
+          "max_power": 194,
+          "avg_hr": 121,
+          "max_hr": 130,
+          "avg_cadence": 89.62138,
+          "zone": 1,
+          "training_load": 8.054039,
+          "decoupling": 2.1586711
+        },
+        {
+          "type": "WORK",
+          "label": "300s@119w90rpm",
+          "duration_secs": 300,
+          "avg_power": 119,
+          "max_power": 177,
+          "avg_hr": 121,
+          "max_hr": 128,
+          "avg_cadence": 90.06,
+          "zone": 1,
+          "training_load": 2.015587,
+          "decoupling": 1.1849407
+        },
+        {
+          "type": "WORK",
+          "label": "1s@117w87rpm",
+          "duration_secs": 1,
+          "avg_power": 117,
+          "max_power": 117,
+          "avg_hr": 124,
+          "max_hr": 124,
+          "avg_cadence": 87.0,
+          "zone": 1,
+          "training_load": 0.0066071134
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_power": 97,
+          "max_power": 97,
+          "avg_hr": 124,
+          "max_hr": 124,
+          "avg_cadence": 85.0,
+          "zone": 1,
+          "training_load": 0.0066071134
         }
       ]
     }
