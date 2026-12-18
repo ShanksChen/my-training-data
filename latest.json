@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T00:38:32.330381",
+    "last_updated": "2026-12-18T05:56:38.890307",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -253,7 +253,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 336,
+      "steps": 1166,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -451,7 +451,7 @@
     "p_max": 867,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-18T00:38:32.329704",
+    "calculation_timestamp": "2026-12-18T05:56:38.889186",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -987,7 +987,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 336,
+      "steps": 1166,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1280,12 +1280,23 @@
       "duration_formatted": "1h30m",
       "workout_summary": null,
       "description_preview": "Warmup\n- 5m 65-69% pace\n- 9m 69-73% pace"
+    },
+    {
+      "id": 170359686,
+      "date": "2027-01-15",
+      "name": "IntervalCoach - \u6709\u6c27\u6280\u672f\u8010\u529b",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 28,
+      "duration_hours": 0.47,
+      "duration_formatted": "28m29s",
+      "workout_summary": "5m16s | 20s | 47s | 20s | 47s | 20s | 3\u00d72m21s / 20s rec | 1m11s | 20s | 2m47s"
     }
   ],
   "workout_summary_stats": {
-    "attempted": 23,
-    "success": 6,
-    "patternA": 6,
+    "attempted": 24,
+    "success": 7,
+    "patternA": 7,
     "patternB": 0,
     "bail_no_workout_doc": 1,
     "bail_no_match": 17
