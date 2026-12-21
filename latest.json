@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-21T07:44:50.870125",
+    "last_updated": "2026-12-21T17:16:54.529407",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -234,7 +234,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 4684,
+      "steps": 4062,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -434,7 +434,7 @@
     "p_max": 864,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-21T07:44:50.868881",
+    "calculation_timestamp": "2026-12-21T17:16:54.528517",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -970,7 +970,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 4684,
+      "steps": 4062,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -989,10 +989,10 @@
       "type": "WORKOUT",
       "sport_type": "Run",
       "planned_tss": 61,
-      "duration_hours": 1.65,
-      "duration_formatted": "1h39m2s",
-      "workout_summary": "10m | 3m | 2\u00d721s / 1m rec | 1h13m20s | 2 \u00d7 5m",
-      "description": "Warmup\n- Easy Jog 10m 7:40-8:00/km Pace\n- Dynamic Stretch 3m free intensity=rest\n\nStrides 2x\n- Strides 60mtr ramp 6:00-5:30/km Pace\n- Walk Back 60s free intensity=rest\n\nMain Set\n- Steady Run 10km 7:20/km Pace\n\nCooldown\n- Easy Jog 5m 8:00/km Pace\n- Static Stretch 5m free intensity=rest"
+      "duration_hours": 1.66,
+      "duration_formatted": "1h39m42s",
+      "workout_summary": "10m | 3m | 2\u00d721s / 1m rec | 1h14m | 2 \u00d7 5m",
+      "description": "Warmup\n- Easy Jog 10m 7:40-8:00/km Pace\n- Dynamic Stretch 3m free intensity=rest\n\nStrides 2x\n- Strides 60mtr ramp 6:00-5:30/km Pace\n- Walk Back 60s free intensity=rest\n\nMain Set\n- Steady Run 10km 7:24/km Pace\n\nCooldown\n- Easy Jog 5m 8:00/km Pace\n- Static Stretch 5m free intensity=rest"
     },
     {
       "id": 168449880,
@@ -1007,7 +1007,19 @@
       "description": "Warmup\n- Easy freestyle (2:38) 100mtr 2:38/100m Pace\n\nTechnique\n- Rest 20s intensity=rest\n\n3x\n- Drill: stroke count (2:49) 25mtr 2:49/100m Pace\n- Easy backstroke (2:44) 25mtr 2:44/100m Pace\n- Rest 10s intensity=rest\n\nMain Set\n- Easy freestyle (2:49) 400mtr 2:49/100m Pace\n- Rest 30s intensity=rest\n\nCooldown\n- Easy freestyle (2:47) 100mtr 2:47/100m Pace\n\n[Swim steps \u00b7 free \u00b7 drill:strokeCount \u00b7 back \u00b7 drill:strokeCount \u00b7 back \u00b7 drill:strokeCount \u00b7 back \u00b7 free \u00b7 free]\n\n[Weekly Plan - Base \u00b7 type:swimRecovery \u00b7 v:1]"
     },
     {
-      "id": 171046800,
+      "id": 171302372,
+      "date": "2026-12-24",
+      "name": "W2 Thu \u00b7 Endurance Swim 800m",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 19,
+      "duration_hours": 0.59,
+      "duration_formatted": "35m40s",
+      "workout_summary": "6m | 2\u00d71m30s / 15s rec | 10m | 2\u00d73m / 15s rec | 2\u00d71m30s / 20s rec | 6m",
+      "description": "Warmup\n- Warmup 200mtr 3:00/100m Pace\n\nDrill Activation 2x\n- Drill Activation 50mtr 3:00/100m Pace\n- Recovery 15s free intensity=rest\n\n- Drill Review 10m free intensity=rest\n\nMain Set\n\nKickboard Continuous 2x\n- Kickboard Continuous 100mtr 3:00/100m Pace\n- Recovery 15s free intensity=rest\n\nNo Kickboard 2x\n- No Kickboard 50mtr 3:00/100m Pace\n- Recovery 20s free intensity=rest\n\nCooldown\n- Easy Swim 200mtr 3:00/100m Pace\n\n---\nStrength 30 min."
+    },
+    {
+      "id": 171888912,
       "date": "2026-12-24",
       "name": "IntervalCoach - Running Time Trial",
       "type": "WORKOUT",
@@ -1017,18 +1029,6 @@
       "duration_formatted": "45m",
       "workout_summary": null,
       "description": "Warmup\n- 3m 65-69% pace\n- 3m 75-79% pace\n- 3m 88-92% pace\n\nMain Set\n- Time Trial 30m 97-101% pace\n\nCooldown\n- 6m 68-72% pace\n\n[Weekly Plan - Base \u00b7 type:runTimeTrialTest \u00b7 v:1]"
-    },
-    {
-      "id": 171302372,
-      "date": "2026-12-24",
-      "name": "W2 Thu \u00b7 Endurance Swim",
-      "type": "WORKOUT",
-      "sport_type": "Swim",
-      "planned_tss": null,
-      "duration_hours": 0.57,
-      "duration_formatted": "34m16s",
-      "workout_summary": "5m39s | 2\u00d71m25s / 15s rec | 10m | 2\u00d72m49s / 15s rec | 2\u00d71m25s / 20s rec | 5m39s",
-      "description": "Warmup\n- Warmup 200mtr free\n\nDrill Activation 2x\n- Drill Activation 50mtr free\n- Recovery 15s free intensity=rest\n\n- Drill Review 10m free intensity=rest\n\nMain Set\n\nKickboard Continuous 2x\n- Kickboard Continuous 100mtr free\n- Recovery 15s free intensity=rest\n\nNo Kickboard 2x\n- No Kickboard 50mtr free\n- Recovery 20s free intensity=rest\n\nCooldown\n- Easy Swim 200mtr free\n\n---\nStrength 30 min."
     },
     {
       "id": 171207069,
@@ -1057,14 +1057,14 @@
     {
       "id": 171207071,
       "date": "2026-12-27",
-      "name": "W2 Sun \u00b7 Long Run 15 km",
+      "name": "W2 Sun \u00b7 Long Run 14.5 km",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 88,
-      "duration_hours": 2.24,
-      "duration_formatted": "2h14m27s",
-      "workout_summary": "10m | 3m | 2\u00d721s / 1m rec | 1h48m45s | 2 \u00d7 5m",
-      "description": "Warmup\n- Easy Jog 10m 7:40-8:00/km Pace\n- Dynamic Stretch 3m free intensity=rest\n\nStrides 2x\n- Strides 60mtr ramp 6:00-5:30/km Pace\n- Walk Back 60s free intensity=rest\n\nMain Set\n- Steady Run 15km 7:15/km Pace\n\nCooldown\n- Easy Jog 5m 8:00/km Pace\n- Static Stretch 5m free intensity=rest\n\n---\nFirst 30 min with a 180spm metronome."
+      "planned_tss": 87,
+      "duration_hours": 2.14,
+      "duration_formatted": "2h8m25s",
+      "workout_summary": "10m | 3m | 2\u00d721s / 1m rec | 1h42m43s | 2 \u00d7 5m",
+      "description": "Warmup\n- Easy Jog 10m 7:40-8:00/km Pace\n- Dynamic Stretch 3m free intensity=rest\n\nStrides 2x\n- Strides 60mtr ramp 6:00-5:30/km Pace\n- Walk Back 60s free intensity=rest\n\nMain Set\n- Steady Run 14.5km 7:05/km Pace\n\nCooldown\n- Easy Jog 5m 8:00/km Pace\n- Static Stretch 5m free intensity=rest\n\n---\nFirst 30 min with a 180spm metronome."
     },
     {
       "id": 168457040,
