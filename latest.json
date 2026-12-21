@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-20T22:12:38.820587",
+    "last_updated": "2026-12-21T01:19:43.948043",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -85,19 +85,19 @@
     "signals": {
       "hrv": {
         "status": "green",
-        "value": 45.0,
-        "baseline_7d": 44.4,
-        "delta_pct": 1.4
+        "value": 50.0,
+        "baseline_7d": 44.7,
+        "delta_pct": 11.9
       },
       "rhr": {
         "status": "green",
-        "value": 52,
+        "value": 51,
         "baseline_7d": 52.1,
-        "delta_bpm": -0.1
+        "delta_bpm": -1.1
       },
       "sleep": {
-        "status": "green",
-        "hours": 7.42,
+        "status": "amber",
+        "hours": 5.97,
         "quality": 2
       },
       "acwr": {
@@ -106,16 +106,16 @@
       },
       "ri": {
         "status": "green",
-        "value": 1.02
+        "value": 1.14
       },
       "tsb": {
         "status": "green",
-        "value": 10.1
+        "value": 12.9
       }
     },
     "signal_summary": {
-      "green": 6,
-      "amber": 0,
+      "green": 5,
+      "amber": 1,
       "red": 0,
       "unavailable": 0
     },
@@ -127,13 +127,13 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 6 green, 0 amber (threshold 2), 0 red.",
+    "reason": "P3 green light. 5 green, 1 amber (threshold 2), 0 red.",
     "alarm_refs": []
   },
   "history": {
     "available": true,
     "last_generated": "2026-11-15",
-    "age_days": 35,
+    "age_days": 36,
     "total_months": 14,
     "history_confidence": "high"
   },
@@ -171,17 +171,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 38.06,
-      "atl": 27.98,
-      "tsb": 10.08,
-      "ramp_rate": -1.77,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "ctl": 37.17,
+      "atl": 24.26,
+      "tsb": 12.91,
+      "ramp_rate": -1.73,
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 233.8,
-      "w_prime": 19676,
+      "eftp": 233.6,
+      "w_prime": 19657,
       "w_prime_kj": 19.7,
-      "p_max": 865,
+      "p_max": 864,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -212,12 +212,12 @@
     },
     "current_metrics": {
       "weight_kg": 76.8,
-      "resting_hr": 52,
-      "hrv": 45.0,
+      "resting_hr": 51,
+      "hrv": 50.0,
       "sleep_quality": 2,
-      "sleep_hours": 7.42,
-      "sleep_formatted": "7h25m",
-      "sleep_score": 84.0,
+      "sleep_hours": 5.97,
+      "sleep_formatted": "5h58m",
+      "sleep_score": 85.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -234,7 +234,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 3878,
+      "steps": 254,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -246,13 +246,13 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": 1.02,
-    "hrv_baseline_7d": 44.4,
+    "recovery_index": 1.14,
+    "hrv_baseline_7d": 44.7,
     "rhr_baseline_7d": 52.1,
-    "hrv_baseline_28d": 46.1,
-    "rhr_baseline_28d": 52.4,
-    "latest_hrv": 45.0,
-    "latest_rhr": 52,
+    "hrv_baseline_28d": 46.2,
+    "rhr_baseline_28d": 52.3,
+    "latest_hrv": 50.0,
+    "latest_rhr": 51,
     "acwr": 0.94,
     "acwr_interpretation": "optimal",
     "monotony": 0.95,
@@ -264,7 +264,7 @@
     "multi_sport_detected": true,
     "strain": 199.0,
     "stress_tolerance": 2.1,
-    "load_recovery_ratio": 2.0,
+    "load_recovery_ratio": 1.8,
     "tss_7d_total": 209.0,
     "tss_28d_total": 888.0,
     "zone_distribution_7d": {
@@ -396,15 +396,15 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": null,
-          "hard_sessions_planned": 1,
+          "planned_tss_delta": 0.64,
+          "hard_sessions_planned": 7,
           "race_proximity": null,
-          "next_week_load": 0.64,
-          "plan_coverage_current_week": 0.2,
+          "next_week_load": 0.28,
+          "plan_coverage_current_week": 1.4,
           "plan_coverage_next_week": 1.4
         },
         "data_quality": "good",
-        "stream_agreement": null
+        "stream_agreement": false
       },
       "previous_phase": "Base",
       "phase_duration_weeks": 5,
@@ -428,13 +428,13 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 233.8,
-    "w_prime": 19676,
+    "eftp": 233.6,
+    "w_prime": 19657,
     "w_prime_kj": 19.7,
-    "p_max": 865,
+    "p_max": 864,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-20T22:12:38.819872",
+    "calculation_timestamp": "2026-12-21T01:19:43.947198",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -442,8 +442,8 @@
       "activities_28d": 19,
       "planned_workouts_7d": 8,
       "ftp_history_days": {
-        "indoor": 279,
-        "outdoor": 279
+        "indoor": 280,
+        "outdoor": 280
       }
     }
   },
@@ -708,45 +708,6 @@
   ],
   "wellness_data": [
     {
-      "date": "2026-12-14",
-      "weight_kg": null,
-      "resting_hr": 51,
-      "hrv_rmssd": 48.0,
-      "hrv_sdnn": null,
-      "sleep_hours": 8.05,
-      "sleep_formatted": "8h3m",
-      "sleep_quality": 1,
-      "sleep_score": 95.0,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": 4526,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
-    {
       "date": "2026-12-15",
       "weight_kg": null,
       "resting_hr": 51,
@@ -979,21 +940,48 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2026-12-21",
+      "weight_kg": null,
+      "resting_hr": 51,
+      "hrv_rmssd": 50.0,
+      "hrv_sdnn": null,
+      "sleep_hours": 5.97,
+      "sleep_formatted": "5h58m",
+      "sleep_quality": 2,
+      "sleep_score": 85.0,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": 254,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "planned_workouts": [
-    {
-      "id": 170748978,
-      "date": "2026-12-20",
-      "name": "W1 Sun \u00b7 Easy Run 12 km",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 72,
-      "duration_hours": 1.9,
-      "duration_formatted": "1h53m42s",
-      "workout_summary": "10m | 3m | 2\u00d721s / 1m rec | 1h28m | 2 \u00d7 5m",
-      "description": "Warmup\n- Easy Jog 10m 7:40-8:00/km Pace\n- Dynamic Stretch 3m free intensity=rest\n\nStrides 2x\n- Strides 60mtr ramp 6:00-5:30/km Pace\n- Walk Back 60s free intensity=rest\n\nMain Set\n- Steady Run 12km 7:20/km Pace\n\nCooldown\n- Easy Jog 5m 8:00/km Pace\n- Static Stretch 5m free intensity=rest\n\n---\nFirst 30 min with a 180spm metronome. Chase cadence, not pace."
-    },
     {
       "id": 171207068,
       "date": "2026-12-22",
@@ -1302,9 +1290,9 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 26,
-    "success": 12,
-    "patternA": 12,
+    "attempted": 25,
+    "success": 11,
+    "patternA": 11,
     "patternB": 0,
     "bail_no_workout_doc": 1,
     "bail_no_match": 14
@@ -1314,7 +1302,7 @@
     "total_training_formatted": "4h42m",
     "total_tss": 209,
     "activities_count": 5,
-    "avg_hrv": 44.4,
+    "avg_hrv": 44.7,
     "avg_resting_hr": 52.1
   },
   "race_calendar": {
