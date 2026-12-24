@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-24T00:25:10.448130",
+    "last_updated": "2026-12-24T06:35:35.510703",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -129,7 +129,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 11.3
+        "value": 13.3
       }
     },
     "signal_summary": {
@@ -188,10 +188,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 36.68,
-      "atl": 25.33,
-      "tsb": 11.35,
-      "ramp_rate": -1.23,
+      "ctl": 36.2,
+      "atl": 22.91,
+      "tsb": 13.29,
+      "ramp_rate": -1.71,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
@@ -251,7 +251,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 295,
+      "steps": 2208,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -450,7 +450,7 @@
     "p_max": 862,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-24T00:25:10.447211",
+    "calculation_timestamp": "2026-12-24T06:35:35.509477",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -800,7 +800,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 6249,
+      "steps": 5914,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -839,7 +839,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 295,
+      "steps": 2208,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
