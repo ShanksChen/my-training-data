@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:49:20.693249",
+  "generated_at": "2026-12-25T14:37:15.176022",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 7,
@@ -213,6 +213,199 @@
           "avg_cadence": 70.0,
           "zone": 1,
           "training_load": 0.0020944378
+        }
+      ]
+    },
+    {
+      "activity_id": "i227664611",
+      "date": "2026-12-25",
+      "type": "Swim",
+      "name": "\u6e38\u6cf3\u4e0e\u62c9\u6c34\u7ec3\u4e601",
+      "interval_summary": [
+        "1x 250m 2:07",
+        "1x 50m 1:40",
+        "2x 50m 2:34",
+        "2x 250m 4:10",
+        "1x 100m 3:42",
+        "1x 50m 11:22",
+        "1x 50m 2:08",
+        "2x 50m 2:13"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "318s@104bpm16rpm",
+          "duration_secs": 318,
+          "avg_hr": 104,
+          "max_hr": 121,
+          "avg_cadence": 16.110064,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 78,
+          "avg_hr": 104,
+          "max_hr": 122,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "50s@112bpm22rpm",
+          "duration_secs": 50,
+          "avg_hr": 112,
+          "max_hr": 120,
+          "avg_cadence": 21.56,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 73,
+          "avg_hr": 122,
+          "max_hr": 138,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "77s@131bpm17rpm",
+          "duration_secs": 75,
+          "avg_hr": 134,
+          "max_hr": 147,
+          "avg_cadence": 17.76,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 94,
+          "avg_hr": 117,
+          "max_hr": 140,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "626s@116bpm7rpm",
+          "duration_secs": 644,
+          "avg_hr": 114,
+          "max_hr": 137,
+          "avg_cadence": 6.7562113,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 66,
+          "avg_hr": 123,
+          "max_hr": 135,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "626s@116bpm7rpm",
+          "duration_secs": 608,
+          "avg_hr": 117,
+          "max_hr": 150,
+          "avg_cadence": 6.3667765,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 72,
+          "avg_hr": 112,
+          "max_hr": 135,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "222s@111bpm10rpm",
+          "duration_secs": 222,
+          "avg_hr": 111,
+          "max_hr": 130,
+          "avg_cadence": 10.355856,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 9,
+          "avg_hr": 111,
+          "max_hr": 115,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "341s@120bpm",
+          "duration_secs": 341,
+          "avg_hr": 120,
+          "max_hr": 147,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 43,
+          "avg_hr": 102,
+          "max_hr": 115,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "64s@108bpm18rpm",
+          "duration_secs": 64,
+          "avg_hr": 108,
+          "max_hr": 122,
+          "avg_cadence": 18.40625,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 13,
+          "avg_hr": 126,
+          "max_hr": 129,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "67s@128bpm20rpm",
+          "duration_secs": 66,
+          "avg_hr": 131,
+          "max_hr": 141,
+          "avg_cadence": 21.333334,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 22,
+          "avg_hr": 131,
+          "max_hr": 141,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "77s@131bpm17rpm",
+          "duration_secs": 79,
+          "avg_hr": 127,
+          "max_hr": 145,
+          "avg_cadence": 16.56962,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 31,
+          "avg_hr": 133,
+          "max_hr": 146,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "67s@128bpm20rpm",
+          "duration_secs": 67,
+          "avg_hr": 125,
+          "max_hr": 134,
+          "avg_cadence": 17.731344,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 661,
+          "avg_hr": 109,
+          "max_hr": 138,
+          "zone": 1
         }
       ]
     }
