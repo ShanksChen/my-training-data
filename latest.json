@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-25T14:37:15.349264",
+    "last_updated": "2026-12-25T20:12:59.688191",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -129,7 +129,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 5.2
+        "value": 12.2
       }
     },
     "signal_summary": {
@@ -200,10 +200,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 37.25,
-      "atl": 32.02,
-      "tsb": 5.23,
-      "ramp_rate": -1.03,
+      "ctl": 35.75,
+      "atl": 23.5,
+      "tsb": 12.25,
+      "ramp_rate": -2.53,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -395,14 +395,13 @@
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       }
     },
-    "consistency_index": 0.17,
+    "consistency_index": 0.2,
     "consistency_details": {
-      "planned_days": 6,
+      "planned_days": 5,
       "completed_days": 1,
       "matched_days": 1,
       "planned_dates": [
         "2026-12-19",
-        "2026-12-20",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
@@ -462,13 +461,13 @@
     "p_max": 861,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-25T14:37:15.175268",
+    "calculation_timestamp": "2026-12-25T20:12:59.687371",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 4,
       "activities_28d": 18,
-      "planned_workouts_7d": 8,
+      "planned_workouts_7d": 6,
       "ftp_history_days": {
         "indoor": 284,
         "outdoor": 284
@@ -1260,15 +1259,27 @@
       "duration_formatted": "28m36s",
       "workout_summary": null,
       "description_preview": "Warmup\n- Easy freestyle (3:04) 200mtr 3:04/100m Pace\nMain Set"
+    },
+    {
+      "id": 173545277,
+      "date": "2027-01-23",
+      "name": "IntervalCoach - \u8102\u80aa\u6c27\u5316\u8010\u529b",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 65,
+      "duration_hours": 1.83,
+      "duration_formatted": "1h50m",
+      "workout_summary": null,
+      "description_preview": "Warmup\n- 15m ramp 105-147w 85rpm\nMain Set"
     }
   ],
   "workout_summary_stats": {
-    "attempted": 25,
+    "attempted": 26,
     "success": 9,
     "patternA": 9,
     "patternB": 0,
     "bail_no_workout_doc": 1,
-    "bail_no_match": 16
+    "bail_no_match": 17
   },
   "weekly_summary": {
     "total_training_hours": 4.65,
