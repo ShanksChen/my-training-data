@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-24T20:10:25.768882",
+    "last_updated": "2026-12-25T00:17:01.950941",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -81,10 +81,10 @@
   "alerts": [
     {
       "metric": "acwr",
-      "value": 0.68,
+      "value": 0.7,
       "severity": "alarm",
       "threshold": "0.75 / 1.35",
-      "context": "ACWR 0.68 outside safe range. Injury/overreach risk elevated.",
+      "context": "ACWR 0.7 outside safe range. Injury/overreach risk elevated.",
       "persistence_days": null,
       "tier": 2
     },
@@ -99,44 +99,44 @@
     }
   ],
   "readiness_decision": {
-    "recommendation": "modify",
-    "priority": 2,
+    "recommendation": "go",
+    "priority": 3,
     "signals": {
       "hrv": {
-        "status": "green",
-        "value": 51.0,
-        "baseline_7d": 45.1,
-        "delta_pct": 13.1
+        "status": "unavailable",
+        "value": null,
+        "baseline_7d": 46.7,
+        "delta_pct": null
       },
       "rhr": {
         "status": "green",
-        "value": 49,
-        "baseline_7d": 52,
-        "delta_bpm": -3
+        "value": 52,
+        "baseline_7d": 51.1,
+        "delta_bpm": 0.9
       },
       "sleep": {
-        "status": "amber",
-        "hours": 6.17,
-        "quality": 3
+        "status": "unavailable",
+        "hours": null,
+        "quality": null
       },
       "acwr": {
         "status": "amber",
-        "value": 0.68
+        "value": 0.7
       },
       "ri": {
-        "status": "green",
-        "value": 1.2
+        "status": "unavailable",
+        "value": null
       },
       "tsb": {
         "status": "green",
-        "value": 2.8
+        "value": 6.6
       }
     },
     "signal_summary": {
-      "green": 4,
-      "amber": 2,
+      "green": 2,
+      "amber": 1,
       "red": 0,
-      "unavailable": 0
+      "unavailable": 3
     },
     "phase_context": {
       "phase": "Base",
@@ -145,18 +145,8 @@
       "modifier_applied": "default"
     },
     "race_week_defers": false,
-    "modification": {
-      "triggers": [
-        "sleep",
-        "acwr"
-      ],
-      "suggested_adjustments": {
-        "intensity": "reduce",
-        "volume": "reduce",
-        "cap_zone": "Z2"
-      }
-    },
-    "reason": "P2 signal count. 2 amber (sleep, acwr) >= threshold 2.",
+    "modification": null,
+    "reason": "P3 green light. 2 green, 1 amber (threshold 2), 0 red.",
     "alarm_refs": []
   },
   "history": {
@@ -194,11 +184,11 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 38.1,
-      "atl": 35.29,
-      "tsb": 2.81,
-      "ramp_rate": -1.1,
-      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
+      "ctl": 37.21,
+      "atl": 30.59,
+      "tsb": 6.62,
+      "ramp_rate": -1.07,
+      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
       "eftp": 232.9,
@@ -235,12 +225,12 @@
     },
     "current_metrics": {
       "weight_kg": 76.8,
-      "resting_hr": 49,
-      "hrv": 51.0,
-      "sleep_quality": 3,
-      "sleep_hours": 6.17,
-      "sleep_formatted": "6h10m",
-      "sleep_score": 76.0,
+      "resting_hr": 52,
+      "hrv": null,
+      "sleep_quality": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_score": null,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -257,7 +247,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 4941,
+      "steps": 33,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -269,14 +259,14 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": 1.2,
-    "hrv_baseline_7d": 45.1,
-    "rhr_baseline_7d": 52,
-    "hrv_baseline_28d": 46.2,
+    "recovery_index": null,
+    "hrv_baseline_7d": 46.7,
+    "rhr_baseline_7d": 51.1,
+    "hrv_baseline_28d": 46.0,
     "rhr_baseline_28d": 52.2,
-    "latest_hrv": 51.0,
-    "latest_rhr": 49,
-    "acwr": 0.68,
+    "latest_hrv": null,
+    "latest_rhr": 52,
+    "acwr": 0.7,
     "acwr_interpretation": "undertraining",
     "monotony": 0.65,
     "monotony_interpretation": "normal",
@@ -287,9 +277,9 @@
     "multi_sport_detected": true,
     "strain": 98.0,
     "stress_tolerance": 1.5,
-    "load_recovery_ratio": 1.3,
+    "load_recovery_ratio": null,
     "tss_7d_total": 151.0,
-    "tss_28d_total": 889.0,
+    "tss_28d_total": 868.0,
     "zone_distribution_7d": {
       "z1_hours": 2.36,
       "z2_hours": 1.57,
@@ -330,12 +320,12 @@
       "sport": "run"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 57692,
+      "z1_seconds": 54568,
       "z2_seconds": 7231,
       "z3_seconds": 3348,
-      "z1_pct": 84.5,
-      "z2_pct": 10.6,
-      "z3_pct": 4.9,
+      "z1_pct": 83.8,
+      "z2_pct": 11.1,
+      "z3_pct": 5.1,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "mixed"
@@ -365,9 +355,9 @@
       },
       "efficiency_factor": {
         "mean_ef_7d": null,
-        "mean_ef_28d": 1.05,
+        "mean_ef_28d": 1.07,
         "qualifying_sessions_7d": 1,
-        "qualifying_sessions_28d": 3,
+        "qualifying_sessions_28d": 2,
         "trend": null,
         "note": "Steady-state cycling sessions only (VI <= 1.05, VI > 0, >= 20min, power+HR data). Rising EF = improving aerobic efficiency. Compare like-for-like sessions only \u2014 EF varies with intensity. Trend compares 7d vs 28d mean (+/-0.03 = stable)."
       },
@@ -395,12 +385,12 @@
       "completed_days": 1,
       "matched_days": 1,
       "planned_dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "completed_dates": [
         "2026-12-19"
@@ -418,11 +408,11 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 1.2,
-          "hard_sessions_planned": 5,
+          "planned_tss_delta": 0.93,
+          "hard_sessions_planned": 3,
           "race_proximity": null,
           "next_week_load": 1.26,
-          "plan_coverage_current_week": 1.0,
+          "plan_coverage_current_week": 0.6,
           "plan_coverage_next_week": 1.4
         },
         "data_quality": "good",
@@ -456,16 +446,16 @@
     "p_max": 862,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-24T20:10:25.768114",
+    "calculation_timestamp": "2026-12-25T00:17:01.949707",
     "data_quality": {
-      "hrv_data_points": 7,
+      "hrv_data_points": 6,
       "rhr_data_points": 7,
       "activities_7d": 3,
-      "activities_28d": 18,
+      "activities_28d": 17,
       "planned_workouts_7d": 8,
       "ftp_history_days": {
-        "indoor": 283,
-        "outdoor": 283
+        "indoor": 284,
+        "outdoor": 284
       }
     }
   },
@@ -628,45 +618,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-12-18",
-      "weight_kg": null,
-      "resting_hr": 58,
-      "hrv_rmssd": 36.0,
-      "hrv_sdnn": null,
-      "sleep_hours": 4.37,
-      "sleep_formatted": "4h22m",
-      "sleep_quality": 4,
-      "sleep_score": 59.0,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": 2104,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-12-19",
       "weight_kg": null,
@@ -891,7 +842,46 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 4941,
+      "steps": 3057,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
+    },
+    {
+      "date": "2026-12-25",
+      "weight_kg": null,
+      "resting_hr": 52,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": 33,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -903,30 +893,6 @@
     }
   ],
   "planned_workouts": [
-    {
-      "id": 171302372,
-      "date": "2026-12-24",
-      "name": "W2 Thu \u00b7 Endurance Swim 800m",
-      "type": "WORKOUT",
-      "sport_type": "Swim",
-      "planned_tss": 19,
-      "duration_hours": 0.59,
-      "duration_formatted": "35m40s",
-      "workout_summary": "6m | 2\u00d71m30s / 15s rec | 10m | 2\u00d73m / 15s rec | 2\u00d71m30s / 20s rec | 6m",
-      "description": "Warmup\n- Warmup 200mtr 3:00/100m Pace\n\nDrill Activation 2x\n- Drill Activation 50mtr 3:00/100m Pace\n- Recovery 15s free intensity=rest\n\n- Drill Review 10m free intensity=rest\n\nMain Set\n\nKickboard Continuous 2x\n- Kickboard Continuous 100mtr 3:00/100m Pace\n- Recovery 15s free intensity=rest\n\nNo Kickboard 2x\n- No Kickboard 50mtr 3:00/100m Pace\n- Recovery 20s free intensity=rest\n\nCooldown\n- Easy Swim 200mtr 3:00/100m Pace\n\n---\nStrength 30 min."
-    },
-    {
-      "id": 172425095,
-      "date": "2026-12-24",
-      "name": "IntervalCoach - Running Time Trial",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 62,
-      "duration_hours": 0.75,
-      "duration_formatted": "45m",
-      "workout_summary": null,
-      "description": "Warmup\n- 3m 65-69% pace\n- 3m 75-79% pace\n- 3m 88-92% pace\n\nMain Set\n- Time Trial 30m 97-101% pace\n\nCooldown\n- 6m 68-72% pace\n\n[Weekly Plan - Base \u00b7 type:runTimeTrialTest \u00b7 v:1]"
-    },
     {
       "id": 171207069,
       "date": "2026-12-25",
@@ -1009,7 +975,7 @@
       "duration_hours": 0.0,
       "duration_formatted": "0s",
       "workout_summary": null,
-      "description_preview": "2027\u8d5b\u5b63"
+      "description": "2027\u8d5b\u5b63"
     },
     {
       "id": 168457238,
@@ -1021,7 +987,7 @@
       "duration_hours": 0.48,
       "duration_formatted": "28m34s",
       "workout_summary": null,
-      "description_preview": "Warmup\n- Easy freestyle (2:38) 200mtr 2:38/100m Pace\nMain Set"
+      "description": "Warmup\n- Easy freestyle (2:38) 200mtr 2:38/100m Pace\n\nMain Set\n- Rest 20s intensity=rest\n\n4x\n- Drill: catch-up (2:49) 50mtr 2:49/100m Pace\n- Steady freestyle (2:21) 50mtr 2:21/100m Pace\n- Rest 10s intensity=rest\n\n- Easy backstroke (3:08) 25mtr 3:08/100m Pace\n- Rest 20s intensity=rest\n- Easy backstroke (3:08) 25mtr 3:08/100m Pace\n- Rest 20s intensity=rest\n- Aerobic freestyle (2:21) 100mtr 2:21/100m Pace\n- Rest 20s intensity=rest\n- Aerobic freestyle (2:21) 100mtr 2:21/100m Pace\n- Rest 20s intensity=rest\n- Aerobic freestyle (2:21) 50mtr 2:21/100m Pace\n- Rest 20s intensity=rest\n\nCooldown\n- Easy freestyle (2:47) 100mtr 2:47/100m Pace\n\n[Swim steps \u00b7 free \u00b7 drill:catchUp \u00b7 free \u00b7 drill:catchUp \u00b7 free \u00b7 drill:catchUp \u00b7 free \u00b7 drill:catchUp \u00b7 free \u00b7 back \u00b7 back \u00b7 free \u00b7 free \u00b7 free \u00b7 free]\n\n[Weekly Plan - Base \u00b7 type:swimTechniqueEndurance \u00b7 v:1]"
     },
     {
       "id": 168457246,
@@ -1223,20 +1189,20 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 26,
-    "success": 11,
-    "patternA": 11,
+    "attempted": 24,
+    "success": 10,
+    "patternA": 10,
     "patternB": 0,
     "bail_no_workout_doc": 1,
-    "bail_no_match": 15
+    "bail_no_match": 14
   },
   "weekly_summary": {
     "total_training_hours": 3.95,
     "total_training_formatted": "3h56m",
     "total_tss": 151,
     "activities_count": 3,
-    "avg_hrv": 45.1,
-    "avg_resting_hr": 52.0
+    "avg_hrv": 46.7,
+    "avg_resting_hr": 51.1
   },
   "race_calendar": {
     "next_race": null,
