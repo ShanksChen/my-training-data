@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:40:24.563740",
+  "generated_at": "2026-12-27T14:49:29.735942",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 7,
@@ -408,6 +408,44 @@
           "avg_hr": 119,
           "max_hr": 119,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i228313722",
+      "date": "2026-12-27",
+      "type": "VirtualRide",
+      "name": "\u57fa\u7840\u8bad\u7ec3",
+      "interval_summary": [
+        "1x 1h27m 133w",
+        "1x 3s 93w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "5221s@133w89rpm",
+          "duration_secs": 5221,
+          "avg_power": 133,
+          "max_power": 218,
+          "avg_hr": 125,
+          "max_hr": 144,
+          "avg_cadence": 89.38441,
+          "zone": 1,
+          "training_load": 43.74024,
+          "decoupling": -1.944952
+        },
+        {
+          "type": "WORK",
+          "label": "3s@93w77rpm",
+          "duration_secs": 3,
+          "avg_power": 93,
+          "max_power": 111,
+          "avg_hr": 124,
+          "max_hr": 125,
+          "avg_cadence": 77.333336,
+          "zone": 1,
+          "training_load": 0.025509775,
+          "decoupling": 24.020407
         }
       ]
     }
