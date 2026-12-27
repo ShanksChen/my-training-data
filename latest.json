@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-27T14:49:29.946486",
+    "last_updated": "2026-12-27T19:30:55.835238",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -129,7 +129,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -5.2
+        "value": 4.3
       }
     },
     "signal_summary": {
@@ -200,17 +200,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 38.98,
-      "atl": 44.22,
-      "tsb": -5.24,
-      "ramp_rate": 0.92,
+      "ctl": 36.93,
+      "atl": 32.64,
+      "tsb": 4.29,
+      "ramp_rate": -1.13,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 232.4,
-      "w_prime": 19559,
-      "w_prime_kj": 19.6,
-      "p_max": 860,
+      "eftp": 232.2,
+      "w_prime": 19539,
+      "w_prime_kj": 19.5,
+      "p_max": 859,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -263,7 +263,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 5347,
+      "steps": 7071,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -395,18 +395,14 @@
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       }
     },
-    "consistency_index": 0.33,
+    "consistency_index": 0.5,
     "consistency_details": {
-      "planned_days": 6,
+      "planned_days": 2,
       "completed_days": 2,
-      "matched_days": 2,
+      "matched_days": 1,
       "planned_dates": [
         "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-26"
       ],
       "completed_dates": [
         "2026-12-26",
@@ -426,10 +422,10 @@
         },
         "stream_2": {
           "planned_tss_delta": null,
-          "hard_sessions_planned": 1,
+          "hard_sessions_planned": 0,
           "race_proximity": null,
           "next_week_load": 0.14,
-          "plan_coverage_current_week": 0.2,
+          "plan_coverage_current_week": 0.0,
           "plan_coverage_next_week": 1.4
         },
         "data_quality": "good",
@@ -457,19 +453,19 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 232.4,
-    "w_prime": 19559,
-    "w_prime_kj": 19.6,
-    "p_max": 860,
+    "eftp": 232.2,
+    "w_prime": 19539,
+    "w_prime_kj": 19.5,
+    "p_max": 859,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-27T14:49:29.735216",
+    "calculation_timestamp": "2026-12-27T19:30:55.834020",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 5,
       "activities_28d": 16,
-      "planned_workouts_7d": 7,
+      "planned_workouts_7d": 2,
       "ftp_history_days": {
         "indoor": 286,
         "outdoor": 286
@@ -999,7 +995,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 5347,
+      "steps": 7071,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1011,18 +1007,6 @@
     }
   ],
   "planned_workouts": [
-    {
-      "id": 171207071,
-      "date": "2026-12-27",
-      "name": "W2 Sun \u00b7 Long Run 14.5 km",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 87,
-      "duration_hours": 2.14,
-      "duration_formatted": "2h8m25s",
-      "workout_summary": "10m | 3m | 2\u00d721s / 1m rec | 1h42m43s | 2 \u00d7 5m",
-      "description": "Warmup\n- Easy Jog 10m 7:40-8:00/km Pace\n- Dynamic Stretch 3m free intensity=rest\n\nStrides 2x\n- Strides 60mtr ramp 6:00-5:30/km Pace\n- Walk Back 60s free intensity=rest\n\nMain Set\n- Steady Run 14.5km 7:05/km Pace\n\nCooldown\n- Easy Jog 5m 8:00/km Pace\n- Static Stretch 5m free intensity=rest\n\n---\nFirst 30 min with a 180spm metronome."
-    },
     {
       "id": 174290437,
       "date": "2026-12-29",
@@ -1320,9 +1304,9 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 25,
-    "success": 8,
-    "patternA": 8,
+    "attempted": 24,
+    "success": 7,
+    "patternA": 7,
     "patternB": 0,
     "bail_no_workout_doc": 1,
     "bail_no_match": 17
