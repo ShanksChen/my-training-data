@@ -65,15 +65,15 @@
       "menstrual": "menstrual_phase and menstrual_phase_predicted are not on the 1-4 scale. Values: PERIOD, FOLLICULAR, OVULATION, LUTEAL, etc."
     },
     "quick_stats": {
-      "total_training_hours": 4.45,
-      "total_training_formatted": "4h26m",
-      "total_activities": 4,
-      "total_tss": 152
+      "total_training_hours": 5.04,
+      "total_training_formatted": "5h2m",
+      "total_activities": 5,
+      "total_tss": 170
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-30T08:41:40.297491",
+    "last_updated": "2026-12-30T16:36:43.889607",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -121,7 +121,7 @@
       },
       "acwr": {
         "status": "green",
-        "value": 0.82
+        "value": 0.89
       },
       "ri": {
         "status": "green",
@@ -129,7 +129,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 4.0
+        "value": 9.4
       }
     },
     "signal_summary": {
@@ -159,14 +159,14 @@
   "summary": {
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 4.45,
-    "total_activities": 4,
+    "total_duration_decimal_hours": 5.04,
+    "total_activities": 5,
     "by_activity_type": {
       "Swim": {
-        "duration_decimal_hours": 0.7,
-        "count": 1,
-        "tss": 17,
-        "distance_km": 1.2
+        "duration_decimal_hours": 1.29,
+        "count": 2,
+        "tss": 35,
+        "distance_km": 2.9
       },
       "VirtualRide": {
         "duration_decimal_hours": 3.37,
@@ -184,11 +184,11 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 36.66,
-      "atl": 32.69,
-      "tsb": 3.97,
-      "ramp_rate": -0.41,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "ctl": 34.81,
+      "atl": 25.39,
+      "tsb": 9.42,
+      "ramp_rate": -2.26,
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
       "eftp": 231.5,
@@ -247,7 +247,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 4202,
+      "steps": 5373,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -266,26 +266,26 @@
     "rhr_baseline_28d": 52.1,
     "latest_hrv": 44.0,
     "latest_rhr": 52,
-    "acwr": 0.82,
+    "acwr": 0.89,
     "acwr_interpretation": "optimal",
-    "monotony": 0.73,
+    "monotony": 0.86,
     "monotony_interpretation": "normal",
     "primary_sport": "cycling",
     "primary_sport_monotony": null,
     "primary_sport_tss_7d": 123.0,
-    "effective_monotony": 0.73,
+    "effective_monotony": 0.86,
     "multi_sport_detected": true,
-    "strain": 111.0,
-    "stress_tolerance": 1.5,
-    "load_recovery_ratio": 1.7,
-    "tss_7d_total": 152.0,
-    "tss_28d_total": 742.0,
+    "strain": 146.0,
+    "stress_tolerance": 1.7,
+    "load_recovery_ratio": 1.8,
+    "tss_7d_total": 170.0,
+    "tss_28d_total": 760.0,
     "zone_distribution_7d": {
-      "z1_hours": 2.24,
-      "z2_hours": 2.19,
+      "z1_hours": 2.83,
+      "z2_hours": 2.2,
       "z3_hours": 0.01,
       "z4_plus_hours": 0.0,
-      "total_hours": 4.45,
+      "total_hours": 5.04,
       "zone_basis": "mixed"
     },
     "grey_zone_percentage": 0.2,
@@ -297,7 +297,7 @@
     "hard_days_this_week": 0,
     "hard_days_note": "Power ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. HR fallback (when no power): z4+ >= 10min, z5+ >= 5min. Per Seiler 3-zone model + Foster. HR-based days flagged with intensity_basis: hr",
     "seiler_tid_7d": {
-      "z1_seconds": 15978,
+      "z1_seconds": 18098,
       "z2_seconds": 38,
       "z3_seconds": 1,
       "z1_pct": 99.8,
@@ -320,12 +320,12 @@
       "sport": "cycling"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 56913,
+      "z1_seconds": 59033,
       "z2_seconds": 5328,
       "z3_seconds": 998,
-      "z1_pct": 90.0,
-      "z2_pct": 8.4,
-      "z3_pct": 1.6,
+      "z1_pct": 90.3,
+      "z2_pct": 8.2,
+      "z3_pct": 1.5,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "mixed"
@@ -407,11 +407,11 @@
         },
         "stream_2": {
           "planned_tss_delta": 0.7,
-          "hard_sessions_planned": 5,
+          "hard_sessions_planned": 6,
           "race_proximity": null,
           "next_week_load": 0.46,
-          "plan_coverage_current_week": 1.2,
-          "plan_coverage_next_week": 1.2
+          "plan_coverage_current_week": 1.4,
+          "plan_coverage_next_week": 1.4
         },
         "data_quality": "good",
         "stream_agreement": false
@@ -444,12 +444,12 @@
     "p_max": 857,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-30T08:41:40.296271",
+    "calculation_timestamp": "2026-12-30T16:36:43.704651",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 4,
-      "activities_28d": 14,
+      "activities_7d": 5,
+      "activities_28d": 15,
       "planned_workouts_7d": 4,
       "ftp_history_days": {
         "indoor": 289,
@@ -458,6 +458,52 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "i229917580",
+      "date": "2026-12-30T20:07:50",
+      "type": "Swim",
+      "name": "IntervalCoach - \u516c\u5f00\u6c34\u57df\u8010",
+      "duration_hours": 0.59,
+      "distance_km": 1.7,
+      "tss": 18,
+      "intensity_factor": 45.89806,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": 123,
+      "max_hr": 151,
+      "avg_cadence": 16.884905,
+      "avg_speed": 2.9,
+      "max_speed": 45.0,
+      "avg_pace": null,
+      "avg_temp": null,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": null,
+      "calories": 442,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "feel": 2,
+      "rpe": 3,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 2113,
+          "z2_time": 7,
+          "z3_time": 0,
+          "z4_time": 0,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        }
+      },
+      "has_intervals": true,
+      "description": "\ud83d\udcca IntervalCoach Analysis\nWorkout score: 6/10\nTSS: 18\n\u8bad\u7ec3\u523a\u6fc0: anaerobic\n\u9884\u8ba1\u6062\u590d: 18h\n\n\ud83d\udd17 interval.coach/r/G97RXQ"
+    },
     {
       "id": "i228313722",
       "date": "2026-12-27T15:46:16",
@@ -925,7 +971,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 4202,
+      "steps": 5373,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1010,6 +1056,18 @@
       "description": "Warmup\n- 9m ramp 104-174w 85rpm\n\nMain Set\n- Step 52% 90rpm 1m 121w 90rpm\n- Step 58% 90rpm 1m 135w 90rpm\n- Step 64% 90rpm 1m 148w 90rpm\n- Step 70% 90rpm 1m 162w 90rpm\n- Step 76% 90rpm 1m 176w 90rpm\n- Step 82% 90rpm 1m 190w 90rpm\n- Step 88% 90rpm 1m 204w 90rpm\n- Step 94% 90rpm 1m 218w 90rpm\n- Step 100% 90rpm 1m 232w 90rpm\n- Step 106% 90rpm 1m 246w 90rpm\n- Step 112% 90rpm 1m 260w 90rpm\n- Step 118% 90rpm 1m 274w 90rpm\n- Step 124% 90rpm 1m 288w 90rpm\n- Step 130% 90rpm 1m 302w 90rpm\n- Step 136% 90rpm 1m 316w 90rpm\n- Step 142% 90rpm 1m 329w 90rpm\n- Step 148% 90rpm 1m 343w 90rpm\n- Step 154% 90rpm 1m 357w 90rpm\n- Step 160% 90rpm 1m 371w 90rpm\n- Step 166% 90rpm 1m 385w 90rpm\n- Step 172% 90rpm 1m 399w 90rpm\n- Step 178% 90rpm 1m 413w 90rpm\n- Step 184% 90rpm 1m 427w 90rpm\n- Step 190% 90rpm 1m 441w 90rpm\n- Step 196% 90rpm 1m 455w 90rpm\n- Easy Spin 85rpm 10m 104-128w 85rpm\n\nCooldown\n- 6m ramp 151-104w\n\n**Protocol: Ramp Test**\n1. Start with a thorough warm-up (10-15 minutes easy spinning)\n2. Begin at ~100W and increase by 20W every minute\n3. Continue until you can no longer maintain the required power\n4. Your FTP is estimated at 75% of your best 1-minute power\n5. This test typically takes 20-25 minutes total\n\n\n[Weekly Plan - Base \u00b7 type:rampTest \u00b7 v:1]\n\n[Watts @ FTP 232]"
     },
     {
+      "id": 175847266,
+      "date": "2027-01-03",
+      "name": "IntervalCoach - \u8102\u80aa\u6c27\u5316\u8010\u529b\u8dd1",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 59,
+      "duration_hours": 1.07,
+      "duration_formatted": "1h4m",
+      "workout_summary": null,
+      "description": "Warmup\n- 3m 65-69% pace\n- 7m 69-73% pace\n\nMain Set\n- Settle In 16m 71-75% pace\n- Fat Max 16m 77-81% pace\n- Cruise 16m 73-77% pace\n\nCooldown\n- 6m 68-72% pace\n\n[Weekly Plan - Base \u00b7 type:enduranceFatMax \u00b7 v:1]"
+    },
+    {
       "id": 174575095,
       "date": "2027-01-05",
       "name": "IntervalCoach - \u6709\u6c27\u957f\u8dd1",
@@ -1066,6 +1124,18 @@
       "duration_hours": 1.25,
       "duration_formatted": "1h15m",
       "workout_summary": "11m @128W | 4\u00d711m @162W / 1m rec | 8m @162W | 8m @128W"
+    },
+    {
+      "id": 175847310,
+      "date": "2027-01-09",
+      "name": "IntervalCoach - \u6709\u6c27\u8010\u529b\u8dd1",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 73,
+      "duration_hours": 1.25,
+      "duration_formatted": "1h15m",
+      "workout_summary": null,
+      "description_preview": "Warmup\n- 4m 65-69% pace\n- 7m 69-73% pace"
     },
     {
       "id": 174576046,
@@ -1220,21 +1290,57 @@
       "duration_hours": 2.5,
       "duration_formatted": "2h30m",
       "workout_summary": "15m @133W | 5m @174W | 6\u00d710m @174W / 10m rec | 10m @128W"
+    },
+    {
+      "id": 175847346,
+      "date": "2027-01-26",
+      "name": "IntervalCoach - \u957f\u8ddd\u79bb\u6709\u6c27",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 94,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
+      "description_preview": "Warmup\n- 5m 65-69% pace\n- 9m 76-80% pace"
+    },
+    {
+      "id": 175847371,
+      "date": "2027-01-27",
+      "name": "IntervalCoach - \u5f00\u653e\u6c34\u57df\u6709\u6c27",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 14,
+      "duration_hours": 0.33,
+      "duration_formatted": "19m49s",
+      "workout_summary": null,
+      "description_preview": "Warmup\n- Easy freestyle (3:04) 100mtr 3:04/100m Pace\nTechnique"
+    },
+    {
+      "id": 175847372,
+      "date": "2027-01-27",
+      "name": "IntervalCoach - \u6838\u5fc3\u7a33\u5b9a\u6027",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 13,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
+      "description_preview": "\u6838\u5fc3\u7a33\u5b9a\u6027\n\u6838\u5fc3\u8bad\u7ec3\uff0c\u6539\u5584\u7a33\u5b9a\u6027\u3001\u59ff\u6001\u548c\u529b\u91cf\u4f20\u9012\n1. \u5e73\u677f\u652f\u6491: 3 \u7ec4 \u00d7 45-60 sec (\u4fdd\u6301\u8eab\u4f53\u6210\u4e00\u6761\u76f4\u7ebf\uff0c\u6536\u7d27\u81c0\u90e8) [\u4f11\u606f: 30 sec]"
     }
   ],
   "workout_summary_stats": {
-    "attempted": 16,
+    "attempted": 20,
     "success": 4,
     "patternA": 4,
     "patternB": 0,
-    "bail_no_workout_doc": 8,
-    "bail_no_match": 12
+    "bail_no_workout_doc": 9,
+    "bail_no_match": 16
   },
   "weekly_summary": {
-    "total_training_hours": 4.45,
-    "total_training_formatted": "4h26m",
-    "total_tss": 152,
-    "activities_count": 4,
+    "total_training_hours": 5.04,
+    "total_training_formatted": "5h2m",
+    "total_tss": 170,
+    "activities_count": 5,
     "avg_hrv": 47.6,
     "avg_resting_hr": 51.6
   },
