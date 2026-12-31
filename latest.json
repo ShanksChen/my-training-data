@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-31T03:07:17.579630",
+    "last_updated": "2026-12-31T11:02:43.340229",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -129,7 +129,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 12.0
+        "value": 13.5
       }
     },
     "signal_summary": {
@@ -179,8 +179,8 @@
   "current_status": {
     "fitness": {
       "ctl": 33.99,
-      "atl": 22.01,
-      "tsb": 11.98,
+      "atl": 20.51,
+      "tsb": 13.48,
       "ramp_rate": -2.21,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
@@ -241,7 +241,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 400,
+      "steps": 3823,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -373,14 +373,13 @@
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       }
     },
-    "consistency_index": 0.33,
+    "consistency_index": 0.5,
     "consistency_details": {
-      "planned_days": 3,
+      "planned_days": 2,
       "completed_days": 2,
       "matched_days": 1,
       "planned_dates": [
         "2026-12-26",
-        "2026-12-29",
         "2026-12-30"
       ],
       "completed_dates": [
@@ -438,13 +437,13 @@
     "p_max": 856,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-31T03:07:17.578696",
+    "calculation_timestamp": "2026-12-31T11:02:43.339535",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 4,
       "activities_28d": 15,
-      "planned_workouts_7d": 4,
+      "planned_workouts_7d": 2,
       "ftp_history_days": {
         "indoor": 290,
         "outdoor": 290
@@ -919,7 +918,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 400,
+      "steps": 3823,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
