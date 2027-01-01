@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2027-01-01T15:51:11.778935",
+    "last_updated": "2027-01-01T22:02:16.657711",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -258,7 +258,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 2261,
+      "steps": 2295,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -420,7 +420,7 @@
           "planned_tss_delta": 1.69,
           "hard_sessions_planned": 3,
           "race_proximity": null,
-          "next_week_load": 1.35,
+          "next_week_load": 1.38,
           "plan_coverage_current_week": 1.0,
           "plan_coverage_next_week": 2.2
         },
@@ -455,7 +455,7 @@
     "p_max": 855,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2027-01-01T15:51:11.777616",
+    "calculation_timestamp": "2027-01-01T22:02:16.656431",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -991,7 +991,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 2261,
+      "steps": 2295,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1165,10 +1165,10 @@
       "name": "W4 Sat \u00b7 Aerobic Endurance 2 h",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 98,
-      "duration_hours": 2.52,
-      "duration_formatted": "2h31m",
-      "workout_summary": "10m @120W | 3\u00d730s @130W / 30s rec | 2\u00d71m @145W / 1m rec | 2h @157W | 4m @157W | 8m @120W | 2m"
+      "planned_tss": 103,
+      "duration_hours": 2.7,
+      "duration_formatted": "2h42m",
+      "workout_summary": "10m @120W | 3\u00d730s @130W / 30s rec | 2\u00d71m @145W / 1m rec | 2h @157W | 3\u00d73m @157W / 2m rec | 8m @120W | 2m"
     },
     {
       "id": 174576046,
